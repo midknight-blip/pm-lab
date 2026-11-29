@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-11-29T07:36:11Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-11-29T09:28:23Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-11-29T01:32:04Z — 243 of 247 pairs priced
-- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-11-29T09:28:21Z — 249 of 249 pairs priced
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-11-29T07:36:10Z — Kalshi 175417 markets, Polymarket 21162 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 989 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 990 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 326
-- Positive pairs still in play: **480** (confirmed same bet: 25, not yet checked: 412)
-- Scans with at least one positive pair: 988
+- Positive pairs still in play: **483** (confirmed same bet: 25, not yet checked: 415)
+- Scans with at least one positive pair: 989
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -33,12 +33,12 @@ Running since 2026-10-14. 989 scans so far. A pair counts as positive when buyin
 | KXUECLSCORE-26NOV26BRICSU-BRI1CSU0 /  | no | +75.8¢ | +75.8¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 39 run, 591 positive spreads seen; typical one lasted 495 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 147. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 133. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Highest temperature in Jeddah on November 27? 32°C — 2 outcomes, +4.0¢ per $1
-  - polymarket: Second-best Code Arena WebDev AI Lab end of December? Google — 2 outcomes, +4.0¢ per $1
   - polymarket: Next Gemini Carbon (4.1+) released on...? December 17 — 15 outcomes, +4.0¢ per $1
   - polymarket: FC Bayern München vs. SC Paderborn 07 FC Bayern München — 2 outcomes, +4.0¢ per $1
   - polymarket: #1 Searched TV Show on Google 2026? The Pitt — 34 outcomes, +4.0¢ per $1
+  - polymarket: Manchester United FC vs. Coventry City FC Coventry City FC — 2 outcomes, +3.9¢ per $1
 
 ## Forecast test
 
