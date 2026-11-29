@@ -1,0 +1,45 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-11-29T07:32:44Z,kalshi,KXNFLSTAGEOFELIM-27PIT,Pittsburgh: Stage of Elimination,6,0.94,0.047,0.013,0.05,2027-02-28T15:00:00Z
+2026-11-29T07:32:44Z,kalshi,KXNEXTTEAMNFL-26THILL,Tyreek Hill's Next Team,32,0.9,0.07,0.03,1.0,2026-12-31T15:00:00Z
+2026-11-29T07:32:44Z,kalshi,KXLLMH2H-26DEC31METAOPEN,Meta vs OpenAI: Highest Arena Score at the end of 2026,2,0.97,0.006,0.024,0.92,2026-12-31T15:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x78ae5ff22656baa6edf9771a7238a51eaacaddf6a3e8eded0d7e586bae197e00,Spain General Election: Granada Winner PSOE,2,0.97,0.0131,0.0169,,2026-11-30T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xa573289d994284c1f6c6ae9dd68d41340177744f6f0621e1006e877542ebe700,"""The Cat in the Hat"" total domestic gross by November 30? 45-55M",3,0.993,0.0001,0.0069,,2026-12-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x0987bf2faae66863a6d558e7a53294265c638e5c8a8c4c1940fd1826df865500,Spain General Election: Podemos # of seats? 0,3,0.949,0.0169,0.0341,,2026-11-30T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x74264bbeeb4fc064783c52a7c5f5a07f368adddd0a72b055a81c36da90c44200,Highest temperature in Shenzhen on November 30? 26°C,3,0.98,0.0063,0.0137,,2026-11-30T12:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x58e1cd6becd857da35a8dd070cc4a454b9e33ac15fda6c1a6ef717f90d986b00,Lowest temperature in Karachi on November 29? 21°C,2,0.961,0.0004,0.0386,,2026-11-29T12:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x6eaee62018e575e1a36c115356a6347f6a6b8331dace93238daf8435b5091a00,Highest temperature in Miami on November 29? 78-79°F,2,0.97,0.0048,0.0252,,2026-11-29T12:00:00Z
+2026-11-29T07:32:44Z,polymarket,0xa892fde6e512e281acb79c2932f90d230fff66ee6194ab6617b4ddcf687d8200,Highest temperature in Istanbul on November 30? 8°C,2,0.98,0.0047,0.0153,,2026-11-30T12:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x3b602b4de169770dd6527b1c7bfba72e55cc58ebc5fbd696f1ce811732206900,"Donald Trump # Truth Social posts December 1 - December 8, 2026? 200+",8,0.976,0.0082,0.0158,,2026-12-08T17:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x85d3c18ca692796d792bdfd58587dfc146e061d0ee83d4a197e470b5109d8100,"#1 Spotify song this week? (December 4) Flower In A Hurricane - Justice, Tame Impala, SZA, King Gizzard & the Lizard Wiz",3,0.991,0.0024,0.0066,,2026-12-04T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xf66dcd56253d719ec1edfef181eebdb234d08dd0e21475c6f344ba0339f07700,November Inflation China - Annual ≤0.4%,2,0.99,0.005,0.005,,2026-12-09T01:30:00Z
+2026-11-29T07:32:44Z,polymarket,0x55692960d1a92f3b2a809719f1b6adbe0c7cab7d3fd4d1974a9ca7a4d5812e00,Bank of Canada Decision in December? 25 bps increase,2,0.99,0.0027,0.0073,,2026-12-09T00:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x1fdcfba7c095f4fc22426c956aff29dcec431a4d8181eabc61a16adc7c043e00,Billboard Hot 100 #1 Song Week of December 12 Choosin' Texas - Ella Langley,6,0.975,0.0028,0.0222,,2026-12-08T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xdfa328c6d9fa4f9bc688cdfe76a4a44d97d185dd48cc6224e00506e3d715d000,#2 Spotify song in the US this week? (December 4) Jingle Bell Rock - Bobby Helms,4,0.969,0.0056,0.0254,,2026-12-04T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x3c999e3eda78afdb1ce33b114e8191237ed6c873e7de7f2a8327c8fd8607b800,FC Bayern München vs. SK Slavia Praha FC Bayern München,2,0.97,0.0131,0.0169,,2026-12-08T20:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x6eb56b7fd3fc348bdfd7afcca316ee12a02c1aa5d084ec5592e6457eaebd0d00,How many dissent at the December Fed meeting? 1,4,0.985,0.005,0.01,,2026-12-10T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x393404b201ce5767b1e847bb97d3beffee50a5a46b6151436e6e6d0d50ddd100,Manchester United FC vs. Coventry City FC Coventry City FC,2,0.94,0.0209,0.0391,,2026-12-05T15:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x1a4ea613a85c3f5fe4fe58baa0d28977caf7c394ffa5aaf6d9b4b5ceaf0b9000,Next Gemini Carbon (4.1+) released on...? December 17,15,0.948,0.0121,0.0399,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x2a4a952b6008b8b88d0cfd0a62c522c69f993f5d3da13da94dd3a408cd9ed200,Where will Zelenskyy and Putin meet next before 2027? Turkey,4,0.993,0.0,0.007,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x0e5e1138aebe94e0e72d14717bad53b79b2727c42ee3de2624b38ca0029e5300,Who will be UFC Lightweight champion at the end of 2026? Justin Gaethje,2,0.959,0.0031,0.0379,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xe372f0d292574a82ec290371bb80c20628dd02908fc37a3bd9e6b1465fc37d00,#1 Searched Movie on Google 2026? Avatar: Fire and Ash,20,0.987,0.0067,0.0063,,2027-04-01T03:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x6b60794d3bcc2e5a3209ae41d6cbb3e23de29863ab566bc2b38e13cbb5151100,Republican nomination odds runner-up on December 31? Marco Rubio,4,0.977,0.0034,0.0197,,2026-12-31T17:00:00Z
+2026-11-29T07:32:44Z,polymarket,0x32c8b8b219a5130c5a34de5133bd60bc92f167b433026c0bb7301de0c30a7000,GPU rental prices (B200) end of 2026? $7.00+,3,0.994,0.0,0.006,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x9ee853a03624ef84d9b24290bd05ad9ab973540b621ec0598abc2d751379f200,Who will be UFC Middleweight champion at the end of 2026? Khamzat Chimaev,3,0.982,0.0043,0.0137,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Alexandria Ocasio-Cortez,2,0.99,0.0029,0.0071,,2026-12-31T17:00:00Z
+2026-11-29T07:32:44Z,polymarket,0xab505e3726d1168170bde7e8bd71811d1cda99dc132227334e242224a1df2a00,The Game Awards: Best Game Direction Grand Theft Auto VI,2,0.986,0.0027,0.0113,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xa166c744b1d40c2831d42d3d83723c10be3e6cfb98ecbe5e72d4f3e67b7ec600,Which company has the best Code Arena WebDev AI model end of December? Anthropic,7,0.977,0.0117,0.0113,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x1a90b678f46586924a1d95a392cc392d8dcfccf644ea817ec4ba99df5f5aea00,Who will be UFC Featherweight champion at the end of 2026? Alexander Volkanovski,2,0.968,0.0024,0.0296,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x9849e6f5bed303f4d12eecb93e69edb642be208ef6d462333f660ab0af06bc00,Who will be the next UFC Pound-For-Pound #1 in 2026? Arman Tsarukyan,2,0.979,0.0013,0.0197,,2027-01-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? SpaceX,3,0.989,0.0007,0.0103,,2027-01-02T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xd331357c7779a8824dc75d4a86470e215e2eacb35f5cedd4069b023ab9243300,Fantasy Football: 2026-27 TE Points Leader Isaiah Likely,4,0.967,0.027,0.006,,2027-01-27T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xcf57918fac46ce701ab0df5cfd5290d6fc61c3370b60e84043eb50e5726bc000,"Katsina, Nigeria Governor Election Winner Umaru Dikko Radda",2,0.98,0.0106,0.0094,,2027-02-07T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x0d3c69efdeb945cb31ac591612ea76f1623d0ec5818bc4e702dad9829f853700,Grammys 2027: Best Latin Rock or Alternative Album Winner FREE SPIRITS - CA7RIEL & Paco Amoroso,4,0.959,0.007,0.034,,2027-02-07T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x251ee2b11596250bd55a7cec766ab54e03532b9eb4a307a057c46746435a0700,Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas,3,0.96,0.0056,0.0344,,2027-02-07T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x83359e181c4f74e0849b3e1042c3aa6bc60d87beb2df934d475921c4739e7f00,Grammys 2027: Best Dance Pop Recording Winner Life Boat. - RAYE,3,0.96,0.0063,0.0337,,2027-02-07T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xc37d76499ff5d4d0b10e7f7b858af4f81885978234b7f3f63ab4caea2becad00,"Adamawa, Nigeria Governor Election Winner Wafarinyi Theman Dalatu",5,0.962,0.0284,0.0096,,2027-02-07T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x91708950dcdd7011344e5023e1b03d02ecf26a5da6528b553bc4a2f180440200,Grammys 2027: Record of the Year Winner Dracula - Tame Impala & JENNIE,5,0.977,0.0074,0.0156,,2027-02-07T23:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xc6ebdac9f7eb2d7fee967565eae5d3b062d9b4ccb2bfa02758936e6845497900,Next Israeli Minister of Defense? Avigdor Lieberman,19,0.979,0.0052,0.0158,,2027-03-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x68592294ddf617906cb160ba84c224bedf6633b5c882bf5f017162bb2a9d7000,Next Israeli Minister of Finance? Naftali Bennett,16,0.967,0.0064,0.0266,,2027-03-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x2f9f0b95880cd5db17f29c388a0e8408f78fa18ee93469ebab1c6cf0e6acf200,Next Brazilian Minister of Defense? Rui Costa,5,0.961,0.007,0.032,,2027-03-01T04:59:00Z
+2026-11-29T07:32:44Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Mali,4,0.991,0.0025,0.0065,,2027-03-31T03:59:00Z
+2026-11-29T07:32:44Z,polymarket,0xe4ecc0d777a1e676d39144d1e86466c63c1d0b77608cbb356a3ab57d4356aa00,How many West Nile neuroinvasive disease cases will be reported among New York City residents in 2026? 35 to 49,4,0.988,0.0014,0.0107,,2027-04-01T03:59:00Z
