@@ -2258,5 +2258,45 @@
   "status": "same",
   "note": "Both: Dune Part Three wins Best Picture at 32nd Critics Choice; only a tie rule differs",
   "checked": "2026-11-26"
+ },
+ "KXEERSTEDIVGAME-26NOV29VOLEIN-TIE|7303914": {
+  "status": "same",
+  "note": "Both: Volendam-Eindhoven Nov 29 result after 90 min + stoppage; only cancellation handling differs (Poly draw=Yes if cancelled)",
+  "checked": "2026-11-30"
+ },
+ "KXEERSTEDIVGAME-26NOV29VOLEIN-VOL|7303913": {
+  "status": "same",
+  "note": "Both: Volendam-Eindhoven Nov 29 result after 90 min + stoppage; only cancellation handling differs",
+  "checked": "2026-11-30"
+ },
+ "KXEERSTEDIVGAME-26NOV29VOLEIN-EIN|7303915": {
+  "status": "same",
+  "note": "Both: Volendam-Eindhoven Nov 29 result after 90 min + stoppage; only cancellation handling differs",
+  "checked": "2026-11-30"
+ },
+ "KXEERSTEDIVGAME-26NOV27AZOSS-TIE|7303868": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list after the game; rules no longer available to compare",
+  "checked": "2026-11-30"
+ },
+ "KXISRPLGAME-26NOV27MPTHTA-MPT|7233683": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list after the game; rules no longer available to compare",
+  "checked": "2026-11-30"
+ },
+ "KXBUNDESLIGASCORE-26NOV28M05UNI-M055UNI1|7201154": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list after the game; rules no longer available to compare",
+  "checked": "2026-11-30"
+ },
+ "KXEERSTEDIVGAME-26NOV27AZOSS-AZ|7303867": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list after the game; rules no longer available to compare",
+  "checked": "2026-11-30"
+ },
+ "KXQSTARSGAME-26NOV28ALWSAD-ALW|7307949": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list after the game; rules no longer available to compare",
+  "checked": "2026-11-30"
  }
 }
