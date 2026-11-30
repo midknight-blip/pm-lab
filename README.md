@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-11-30T00:16:46Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-11-30T08:31:30Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-11-30T00:16:43Z — 244 of 249 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-11-29T20:39:02Z — Kalshi 182289 markets, Polymarket 20982 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-11-30T08:31:30Z — Kalshi 146091 markets, Polymarket 21524 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 992 scans so far. A pair counts as positive when buyin
 | KXUECLSCORE-26NOV26BRICSU-BRI1CSU0 /  | no | +75.8¢ | +75.8¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 39 run, 591 positive spreads seen; typical one lasted 495 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 133. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 147. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Highest temperature in Jeddah on November 27? 32°C — 2 outcomes, +4.0¢ per $1
   - polymarket: Next Gemini Carbon (4.1+) released on...? December 17 — 15 outcomes, +4.0¢ per $1
   - polymarket: FC Bayern München vs. SC Paderborn 07 FC Bayern München — 2 outcomes, +4.0¢ per $1
-  - polymarket: #1 Searched TV Show on Google 2026? The Pitt — 34 outcomes, +4.0¢ per $1
-  - polymarket: Manchester United FC vs. Coventry City FC Coventry City FC — 2 outcomes, +3.9¢ per $1
+  - polymarket: #1 Searched TV Show on Google 2026? Stranger Things — 34 outcomes, +4.0¢ per $1
+  - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
 
 ## Forecast test
 
