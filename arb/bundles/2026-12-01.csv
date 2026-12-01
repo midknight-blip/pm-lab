@@ -1,0 +1,34 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-01T02:13:55Z,kalshi,KXFRPRES1R3RD-27-3,Next French presidential election: 3rd place (1st round),15,0.91,0.06,0.03,1.0,2027-05-01T14:00:00Z
+2026-12-01T02:13:55Z,kalshi,KXLLMH2H-26DEC31METAOPEN,Meta vs OpenAI: Highest Arena Score at the end of 2026,2,0.96,0.01,0.03,1.0,2026-12-31T15:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x971b5ab82dca4733c3e03c0015db535712119bcc1b52793c0ef1318dce6a6600,Next Prime Minister of Spain? Pedro Sánchez,8,0.988,0.0003,0.0117,,2026-11-30T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xe15378d02851754f9b1e0170539e99e92a7c67577d775bda194423d26571cd00,Highest temperature in Dallas on December 2? 72-73°F,3,0.98,0.0064,0.0136,,2026-12-02T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x3c8d4f84e63e2b91fbb22c4ca010fd441cdc204b1aebbf2dc50c2938d6291a00,Highest temperature in Shenzhen on December 2? 26°C,4,0.978,0.0064,0.0156,,2026-12-02T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x5ab768a2753a30e7416f1323739e03964f459c831e053a377cfd27a0832f4200,Highest temperature in Hong Kong on December 2? 27°C,3,0.98,0.0061,0.0139,,2026-12-02T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x194b7d5dee4b5391c1c2479e8b3767133ff656bdb23bd0c4c6bd9a1653806100,Highest temperature in Moscow on December 1? -5°C,4,0.963,0.0054,0.0316,,2026-12-01T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x3cbbe55f2e25974f3471483155d526f8d7794a64ad9e73a577a1fc4c0367db00,Highest temperature in San Francisco on December 2? 62-63°F,2,0.96,0.0049,0.0351,,2026-12-02T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0xbfb467659dd6c04142f8e4944c8cfdd92603e7ae8d16a5f676f96ef66eb4c900,Highest temperature in Karachi on December 2? 29°C,3,0.979,0.0054,0.0156,,2026-12-02T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0xa0e46680198b73cddb455c2d39e7cd21d0c35893c65b51c026935bf57f22ef00,Lowest temperature in London on December 1? 11°C,4,0.958,0.0021,0.0399,,2026-12-01T12:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x8d902f6493aa4b434c1dc3635fe7963274518b6fd6d8498fb783d2b29fd52c00,The Game Awards: Best Multiplayer Big Walk,2,0.98,0.0039,0.0161,,2026-12-10T23:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xae34d21686839feefe5b4e87fdf8a6ce27e802ffde338f06cb206504d29bf500,Villarreal CF vs. Sabah FK Villarreal CF,2,0.96,0.012,0.028,,2026-12-08T17:45:00Z
+2026-12-01T02:13:55Z,polymarket,0x1a4ea613a85c3f5fe4fe58baa0d28977caf7c394ffa5aaf6d9b4b5ceaf0b9000,Next Gemini Carbon (4.1+) released on...? December 18,15,0.957,0.0125,0.0305,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? OpenAI,2,0.989,0.0006,0.0104,,2027-01-02T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xdf994e20d1ec45896f431b9cdc0f98a72e504f29a3da87698c7c860518ce4c00,Elon Musk # tweets in December 2026? 1400+,26,0.985,0.0083,0.0067,,2027-01-01T05:00:00Z
+2026-12-01T02:13:55Z,polymarket,0x92fa5dc99566487b91775a40218e3462b16f4d35ae795fb2495c7613fd7bf000,How many different countries will Israel strike in 2026? 4,4,0.99,0.0,0.01,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x2a4a952b6008b8b88d0cfd0a62c522c69f993f5d3da13da94dd3a408cd9ed200,Where will Zelenskyy and Putin meet next before 2027? No meeting before 2027,3,0.974,0.0,0.026,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x90022f6e860e22a5c9e67b65827511c64473606e159d7f4344b822981388d700,#1 Searched Passing on Google 2026? Dolly Parton,19,0.965,0.0037,0.0313,,2027-04-01T03:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x075618cfcad2bfd274613928669f336a9ce9ae3b28128131b0e4eaa1fa5f6b00,#1 Searched Passing on Google in the US 2026? Hayden Panettiere,26,0.98,0.0057,0.0143,,2027-04-01T03:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x62f36b37c2918992fdf5b08e8d86ff130919b4db80e2225682de3c03d520de00,Who will be UFC Heavyweight champion at the end of 2026? Ciryl Gane,2,0.989,0.0012,0.0098,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xe2d56f5973f64ead4f989d80ba0d8e907f27563113328a8d14dc5273413cfb00,#3 Spotify Artist 2026 Taylor Swift,8,0.973,0.0026,0.0244,,2027-02-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x5647f1b853f545d8d565daa339f52cbe54c677b6320d51e6ad9070c26d4b0300,#1 Searched TV Show on Google 2026? A Knight of the Seven Kingdoms,36,0.974,0.0079,0.0181,,2027-04-01T03:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xab505e3726d1168170bde7e8bd71811d1cda99dc132227334e242224a1df2a00,The Game Awards: Best Game Direction Grand Theft Auto VI,2,0.97,0.0026,0.0274,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x809e81d2ad9f4141c7dc615ca53153e169402415dd60e592e6ec360fed5ae200,League of Legends Global Power Rankings Post Worlds: Rank 1 BLG,5,0.974,0.0017,0.0243,,2027-01-15T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xbccd9b41bb1613743f94e64ae5c4cbeede22da4ee973999dbcd197d55035c300,SB Energy IPO Closing Market Cap No IPO before January 2027,2,0.989,0.001,0.01,,2027-01-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x30fa12b34da5a1f198ccefcf379b89ca9392b89b669a022ffc3e509346248a00,Pro Football: 2026-27 Passing Touchdowns Leader Deshaun Watson,22,0.957,0.0206,0.0224,,2027-01-27T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xa8cba0039f41801c327419428ad901551dd2043e4d3d4b14f24f8c6e76a8d700,NCAA Football: 2027 National Champion USC Trojans,10,0.937,0.0355,0.0275,,2027-01-26T00:00:00Z
+2026-12-01T02:13:55Z,polymarket,0xd0d2cb4c30f1d17e10ba41cedefd3e332a1db50628b08aea889df6b5f7200c00,#2 Spotify Song 2026 Babydoll – Dominic Fike,14,0.984,0.0017,0.0143,,2027-02-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner La Perla - Rosalia & Yahritza Y Su Esencia,3,0.979,0.0043,0.0167,,2027-02-07T23:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x251ee2b11596250bd55a7cec766ab54e03532b9eb4a307a057c46746435a0700,Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas,3,0.956,0.0055,0.0385,,2027-02-07T23:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xdc032e06a7c29a5c62d7084023f4b5ed10a3311e571417a95c82e8c3e0b1ee00,Next Israeli Minister of National Security? No Next Minister by Feb 28,19,0.985,0.0057,0.0093,,2027-03-01T04:59:00Z
+2026-12-01T02:13:55Z,polymarket,0xafb2096913db5ef1afadba161fc4e99303df67bc8e0ca39746e213a494ed3b00,Next Senator in Klobuchar's Minnesota seat? Kelly Morrison,6,0.945,0.0235,0.0315,,2027-04-01T03:59:00Z
+2026-12-01T02:13:55Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.99,0.0025,0.0075,,2027-03-31T03:59:00Z
