@@ -1,0 +1,23 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-02T02:41:13Z,kalshi,KXKANAGAWAGOV-27APR11,Kanagawa gubernatorial election winner?,7,0.94,0.05,0.01,5.0,2027-05-11T15:00:00Z
+2026-12-02T02:41:13Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.98,0.009,0.011,5.0,2027-05-11T15:00:00Z
+2026-12-02T02:41:13Z,kalshi,KXNEXTTEAMNFL-26THILL,Tyreek Hill's Next Team,32,0.92,0.071,0.009,1.0,2026-12-31T15:00:00Z
+2026-12-02T02:41:13Z,polymarket,0x971b5ab82dca4733c3e03c0015db535712119bcc1b52793c0ef1318dce6a6600,Next Prime Minister of Spain? Alberto Núñez Feijóo,3,0.984,0.0003,0.0157,,2026-11-30T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0xacad0348b578e5355db1fb9a5a4e774f672351520bfc4444c87498e8e6978e00,"Donald Trump # Truth Social posts November 27 - December 4, 2026? 20-39",6,0.963,0.0063,0.0307,,2026-12-04T17:00:00Z
+2026-12-02T02:41:13Z,polymarket,0xe15378d02851754f9b1e0170539e99e92a7c67577d775bda194423d26571cd00,Highest temperature in Dallas on December 2? 74-75°F,3,0.98,0.0061,0.0139,,2026-12-02T12:00:00Z
+2026-12-02T02:41:13Z,polymarket,0x62249dceee9e506d807dcc74d0b6259b6b36bc06773f414eadb1a4cb7bc59600,Highest temperature in Toronto on December 2? 10°C,3,0.98,0.0058,0.0142,,2026-12-02T12:00:00Z
+2026-12-02T02:41:13Z,polymarket,0xb3b16a8273f795bbcbe4bcfa5ce84d71df8a6c33c39deaa0f655ee7650edf100,Solana price on December 7? 60-70,2,0.99,0.0046,0.0054,,2026-12-07T17:00:00Z
+2026-12-02T02:41:13Z,polymarket,0x90022f6e860e22a5c9e67b65827511c64473606e159d7f4344b822981388d700,#1 Searched Passing on Google 2026? Warren Buffett,23,0.98,0.0038,0.0162,,2027-04-01T03:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? SpaceX,2,0.989,0.0006,0.0104,,2027-01-02T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x0e5e1138aebe94e0e72d14717bad53b79b2727c42ee3de2624b38ca0029e5300,Who will be UFC Lightweight champion at the end of 2026? Arman Tsarukyan,2,0.99,0.0015,0.0085,,2027-01-01T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x1b7675c0829247fa1d818770fc0adf604a6e7863f530723f2188637d3f763d00,GPU rental prices (A100) end of December 2026? $1.00-$1.25,3,0.988,0.0,0.012,,2027-01-01T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0xb834387e8e88aff0cc6df386cac30af3993e92e97d93a5d939c4f0dbb8f3a700,"OpenRouter AI token usage Nov 30 to Dec 27, 2026? 1075T+",3,0.98,0.0048,0.0152,,2026-12-28T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x9ee853a03624ef84d9b24290bd05ad9ab973540b621ec0598abc2d751379f200,Who will be UFC Middleweight champion at the end of 2026? Khamzat Chimaev,2,0.982,0.0012,0.0168,,2027-01-01T04:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x689ca936e16405fd266ec01589a4c5d0c71692fe34037f1e542954be3c4eb300,Pro Football: 2026-27 Scrimmage Touchdowns Leader Travis Kelce,6,0.958,0.0135,0.0285,,2027-01-12T23:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner Hasta Jesus Tuvo Un Mal Dia - CA7RIEL & Paco Amoroso feat. Sting,3,0.957,0.0043,0.0387,,2027-02-07T23:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.974,0.0075,0.0185,,2027-02-07T23:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x83359e181c4f74e0849b3e1042c3aa6bc60d87beb2df934d475921c4739e7f00,Grammys 2027: Best Dance Pop Recording Winner Life Boat. - RAYE,3,0.96,0.0063,0.0337,,2027-02-07T23:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x6d5063797caac7008002a70a0b1a54c63025ff1664d3f0793f26e6deed388700,World Happiness Report 2027: last country Afghanistan,6,0.951,0.0119,0.0371,,2027-04-01T03:59:00Z
+2026-12-02T02:41:13Z,polymarket,0xafb2096913db5ef1afadba161fc4e99303df67bc8e0ca39746e213a494ed3b00,Next Senator in Klobuchar's Minnesota seat? Will Stancil,6,0.957,0.0241,0.0189,,2027-04-01T03:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.99,0.0025,0.0075,,2027-03-31T03:59:00Z
+2026-12-02T02:41:13Z,polymarket,0x41d7fec03ec99f7bd7eb28f7129d44e00bde2e2911fcd6578210fb6e1348b000,South African Reserve Bank Decision in May? 50+ bps increase,5,0.977,0.0054,0.0176,,2027-05-27T23:59:00Z
