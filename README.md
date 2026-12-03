@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-03T10:32:09Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-03T13:47:46Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -15,8 +15,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 Running since 2026-10-14. 997 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
-- Positive pairs ruled out as different bets after reading the rules: 326
-- Positive pairs still in play: **508** (confirmed same bet: 28, not yet checked: 432)
+- Positive pairs ruled out as different bets after reading the rules: 330
+- Positive pairs still in play: **504** (confirmed same bet: 30, not yet checked: 424)
 - Scans with at least one positive pair: 996
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
@@ -42,9 +42,9 @@ Running since 2026-10-14. 997 scans so far. A pair counts as positive when buyin
 
 ## Forecast test
 
-- Forecasts made: 125, settled: 104, still open: 31
-- Accuracy score (lower is better): Claude 0.163, market 0.108 → so far the market is more accurate; gap +0.055 (± 0.015). Needs ~100 settled before this means much.
-- Paper bets (when Claude disagreed by 5+ points): 75 bets, $24.66 staked, result $-3.49 (-14%)
+- Forecasts made: 135, settled: 108, still open: 29
+- Accuracy score (lower is better): Claude 0.159, market 0.108 → so far the market is more accurate; gap +0.051 (± 0.015). Needs ~100 settled before this means much.
+- Paper bets (when Claude disagreed by 5+ points): 76 bets, $24.87 staked, result $-3.70 (-15%)
 
 ---
 How it works: `src/` has the code, `arb/` and `forecast/` hold the data. See `CHECKIN.md` for what the twice-weekly Claude check-in does.
