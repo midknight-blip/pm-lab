@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-02T09:21:50Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-03T07:33:21Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-02T08:16:40Z — 250 of 250 pairs priced
-- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-02T02:44:31Z — Kalshi 163150 markets, Polymarket 20235 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 1 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-03T07:33:20Z — Kalshi 147995 markets, Polymarket 20455 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 996 scans so far. A pair counts as positive when buyin
 | KXUECLSCORE-26NOV26BRICSU-BRI1CSU0 /  | no | +75.8¢ | +75.8¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 41 run, 604 positive spreads seen; typical one lasted 570 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 85. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
-  - polymarket: Next Gemini Carbon (4.1+) released on...? December 17 — 15 outcomes, +4.0¢ per $1
+- Same-site bundles in the last 3 days: 78. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Lowest temperature in London on December 1? 11°C — 4 outcomes, +4.0¢ per $1
   - polymarket: #1 Searched TV Show on Google 2026? Stranger Things — 34 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Latin Song Winner Hasta Jesus Tuvo Un Mal Dia - CA7 — 3 outcomes, +3.9¢ per $1
+  - polymarket: World Happiness Report 2027: last country Afghanistan — 6 outcomes, +3.7¢ per $1
 
 ## Forecast test
 

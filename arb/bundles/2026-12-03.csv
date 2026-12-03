@@ -1,0 +1,22 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-03T07:30:18Z,kalshi,KXKANAGAWAGOV-27APR11,Kanagawa gubernatorial election winner?,7,0.94,0.05,0.01,5.0,2027-05-11T15:00:00Z
+2026-12-03T07:30:18Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.98,0.009,0.011,5.0,2027-05-11T15:00:00Z
+2026-12-03T07:30:18Z,kalshi,KXFRPRES1R3RD-27-3,Next French presidential election: 3rd place (1st round),15,0.92,0.06,0.02,5.0,2027-05-01T14:00:00Z
+2026-12-03T07:30:18Z,kalshi,KXWTIVSBRENT-26DEC31,Annual Return: WTI vs. Brent?,2,0.96,0.018,0.022,1.0,2027-01-01T04:59:00Z
+2026-12-03T07:30:18Z,kalshi,KXNETFLIXRANKSHOWRUNNERUP-26DEC07,#2 US Netflix Show this week?,15,0.93,0.06,0.01,1.0,2026-12-08T15:00:00Z
+2026-12-03T07:30:18Z,polymarket,0x89944590bfc56486655d7781e7085244a7b720fc3fbea6046ce4d55ec1199b00,#1 Spotify song in the US this week? (December 4) All I Want For Christmas Is You - Mariah Carey,12,0.978,0.0015,0.0205,,2026-12-04T23:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x0771a6fb562732ba05478fc2d5f2f764cdd2ddc33f6e955974b202c8a37f9c00,November Inflation China - Monthly ≤0.0%,3,0.967,0.0019,0.0311,,2026-12-09T01:30:00Z
+2026-12-03T07:30:18Z,polymarket,0x1fdcfba7c095f4fc22426c956aff29dcec431a4d8181eabc61a16adc7c043e00,Billboard Hot 100 #1 Song Week of December 12 All I Want For Christmas Is You - Mariah Carey,2,0.984,0.0003,0.0157,,2026-12-08T23:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x2519e258a24e7c847d53022e321cc54605568961adb75f79abaa0c2a33aa7600,Next leader out of power before 2027? Netanyahu - Israel PM,22,0.993,0.0,0.007,,2027-01-01T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x81dfa1d86505b90599bf11862b3cbfe0143007e0d7ed8f60ec42bced60622200,#1 Searched Person on Google 2026? Lindsay Clancy,47,0.964,0.0077,0.0283,,2027-04-01T03:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? SpaceX,2,0.99,0.0006,0.0094,,2027-01-02T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0xe28c1143c80f0b5b12e5a7c92e8ac0f150f956ca6139102d3079cbfa5d9f8b00,GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50,4,0.971,0.0,0.029,,2027-01-01T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x62f36b37c2918992fdf5b08e8d86ff130919b4db80e2225682de3c03d520de00,Who will be UFC Heavyweight champion at the end of 2026? Ciryl Gane,2,0.991,0.0008,0.0082,,2027-01-01T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0xd2c21cbb9d2cb407ab3dcf619d93f6d65b7967154cd6ee930f7758baa2b4bf00,"OpenAI IPO Closing Market Cap No IPO by December 31, 2026",2,0.992,0.0007,0.0073,,2027-01-01T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x6ceb0d1c3c020b91ebaea787667b4f2359242f0e45f09611c8f537f98b64f500,Brazil Annual Inflation 2026 5.50-5.99%,10,0.984,0.0051,0.0109,,2027-01-13T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x689ca936e16405fd266ec01589a4c5d0c71692fe34037f1e542954be3c4eb300,Pro Football: 2026-27 Scrimmage Touchdowns Leader Travis Kelce,6,0.955,0.013,0.032,,2027-01-12T23:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x73510e04db9c9a1fee95093a7a01f1248e8fe988d602785b049fdb61e15a6400,Pro Football: 2026-27 Receiving Yards Leader CeeDee Lamb,6,0.952,0.012,0.036,,2027-01-27T04:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x0d3c69efdeb945cb31ac591612ea76f1623d0ec5818bc4e702dad9829f853700,Grammys 2027: Best Latin Rock or Alternative Album Winner FREE SPIRITS - CA7RIEL & Paco Amoroso,4,0.979,0.0071,0.0139,,2027-02-07T23:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.957,0.0075,0.0355,,2027-02-07T23:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x2691d175a836dd78c6f180752d753910b8b021d73c2b9ac4addbe255d1ed3000,AFCON 2027 Qualifying: Group B Winner Angola,4,0.963,0.0245,0.0125,,2027-03-31T03:59:00Z
+2026-12-03T07:30:18Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.99,0.0025,0.0075,,2027-03-31T03:59:00Z
