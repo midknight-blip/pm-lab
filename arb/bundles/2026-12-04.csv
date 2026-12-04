@@ -23,3 +23,37 @@ ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
 2026-12-04T07:58:06Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.989,0.0025,0.0085,,2027-03-31T03:59:00Z
 2026-12-04T07:58:06Z,polymarket,0x5bd61b5b1709e79a557c5e5e82b9818470803aede8680c570eaffa2ece8fd500,2027 Wisconsin Supreme Court Election Winner Pedro Colón,2,0.99,0.0047,0.0053,,2027-04-07T03:59:00Z
 2026-12-04T07:58:06Z,polymarket,0xafb2096913db5ef1afadba161fc4e99303df67bc8e0ca39746e213a494ed3b00,Next Senator in Klobuchar's Minnesota seat? Will Stancil,6,0.939,0.0233,0.0377,,2027-04-01T03:59:00Z
+2026-12-04T20:54:36Z,kalshi,KXGRAMMY-BRBS69,Grammy Winner: Best R&B Song,6,0.93,0.051,0.019,37.0,2027-02-08T04:59:00Z
+2026-12-04T20:54:36Z,kalshi,KXGRAMMY-BABNASR69,"Grammy Winner: Best Audio Book, Narration, and Storytelling Recording",7,0.94,0.031,0.029,35.31,2027-02-08T04:59:00Z
+2026-12-04T20:54:36Z,kalshi,KXNFLMOSTRSHYDS-26DEC06MIADEN,Miami vs Denver: Most Rushing Yards,2,0.95,0.032,0.018,1.0,2026-12-07T00:05:00Z
+2026-12-04T20:54:36Z,polymarket,0xcdf6a15e4f95e80e282e610d4f130bd780674e628f7b2a907906ace928a18600,Brantford—Brant South By-Election Winner Kevin Davis,3,0.982,0.0066,0.0114,,2026-12-07T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x263205cb6d44b656f27889bc24be4bd743af365cd0d7d0b9bc29cda056518500,Reserve Bank of Australia Decision in December 25 bps decrease,2,0.992,0.0001,0.0079,,2026-12-08T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x3b602b4de169770dd6527b1c7bfba72e55cc58ebc5fbd696f1ce811732206900,"Donald Trump # Truth Social posts December 1 - December 8, 2026? 40-59",6,0.96,0.0068,0.0332,,2026-12-08T17:00:00Z
+2026-12-04T20:54:36Z,polymarket,0x293c6c10b539ddfdb866b9f376034c902755b7ac0526275496354590dbc14a00,Bank of Brazil decision in December? 50+ bps increase,2,0.986,0.0002,0.0138,,2026-12-09T11:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x1673ca6208639dc64391cef41174c26386746f8ccf07151a4f5abe46b1e6a100,Wimborne Town FC vs. Bradford City AFC Bradford City AFC,2,0.96,0.0047,0.0353,,2026-12-04T19:30:00Z
+2026-12-04T20:54:36Z,polymarket,0x809e81d2ad9f4141c7dc615ca53153e169402415dd60e592e6ec360fed5ae200,League of Legends Global Power Rankings Post Worlds: Rank 1 DK,6,0.981,0.0016,0.0174,,2027-01-15T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x832b97540e925a5348a91203a275eb955645196bb5b0106c7750f7c91eb3cb00,LoL Offseason: Diable Next Team Bilibili Gaming,2,0.993,0.0005,0.0066,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0xff63b3ff3e246ec104bbc1bf6a2466262d635b4535a0ea01165d3ea0ed094c00,F1: Action of the Year Lewis Hamilton,2,0.973,0.012,0.015,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x42a4feb11c65c59e723dc039f9a7e5ef316ebeb7b76120c63cab570afb894500,Pro Football: NFC East Champion Washington Commanders,3,0.972,0.0197,0.0083,,2027-01-04T00:00:00Z
+2026-12-04T20:54:36Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? SpaceX,2,0.99,0.0006,0.0094,,2027-01-02T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x4654cc7160ee30b0be307c523592288cf8b1c2297016574ab4f36c7a07802500,Who will be UFC Welterweight champion at the end of 2026? Islam Makhachev,3,0.992,0.0012,0.0068,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x720fc4839c08ebf13db2870864b1529ed949e56906557840d79407f819e36800,"U.S. tariff rate on China on December 31, 2026? 5–15%",2,0.964,0.0,0.036,,2026-12-31T00:00:00Z
+2026-12-04T20:54:36Z,polymarket,0x32c8b8b219a5130c5a34de5133bd60bc92f167b433026c0bb7301de0c30a7000,GPU rental prices (B200) end of 2026? $7.00+,2,0.973,0.0,0.027,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0xe3d3ca54234dac19b6a367ed37ad7d55db2097b4211cb0e479223caeb155a000,Argentina Official USD Exchange Rate end of 2026? 1450.00–1499.99,2,0.959,0.0016,0.0394,,2026-12-31T00:00:00Z
+2026-12-04T20:54:36Z,polymarket,0x6884dc0fd4c05a6d49396c20e788204c6564d91e5044b9f1b83c3b0b9803b500,How many votes will Hakeem Jeffries get on first ballot? 250-254,3,0.98,0.0062,0.0138,,2027-01-04T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Jon Ossoff,7,0.989,0.0029,0.0081,,2026-12-31T17:00:00Z
+2026-12-04T20:54:36Z,polymarket,0x2f51c35cd02158dbcea937bfff12fd3d978cecb1fd438692b05befd3a6f45300,SpaceX’s Market Cap end of December 2026? $1.40-$1.70T,4,0.93,0.0311,0.0389,,2026-12-31T17:00:00Z
+2026-12-04T20:54:36Z,polymarket,0xe05e771fc26f5569cf20fb1642f74d794a06d3a57e1220071329e11bd57c8b00,Who will be UFC Light Heavyweight champion at the end of 2026? Jamahal Hill,2,0.989,0.0007,0.0103,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x9dca1c5b757eca2f72b7980d229fcf28608257f6bbda857eb9f1ab46896c4900,People's Bank of China rate change by December 31? Increase,2,0.991,0.0002,0.0088,,2026-12-31T15:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x62f36b37c2918992fdf5b08e8d86ff130919b4db80e2225682de3c03d520de00,Who will be UFC Heavyweight champion at the end of 2026? Josh Hokit,2,0.981,0.0013,0.0177,,2027-01-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x30fa12b34da5a1f198ccefcf379b89ca9392b89b669a022ffc3e509346248a00,Pro Football: 2026-27 Passing Touchdowns Leader Kirk Cousins,20,0.953,0.0203,0.0267,,2027-01-27T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0xf03660bae6e2031c0d651cc96e7ff4d1028ebf55c28d1a3c282dabd0d9141200,"Enugu, Nigeria Governor Election Winner Geoffrey Uchechukwu Nnaji",4,0.961,0.0176,0.0214,,2027-02-07T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner La Perla - Rosalia & Yahritza Y Su Esencia,3,0.975,0.0042,0.0208,,2027-02-07T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.986,0.0076,0.0065,,2027-02-07T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x8d9cae4423b581276dd33b77d777397c91cb3debcd1154a4f6fca5b19816e200,Grammys 2027: Best R&B Solo Performance Winner Out the Window - Kehlani,3,0.973,0.0065,0.0205,,2027-02-07T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0xcf57918fac46ce701ab0df5cfd5290d6fc61c3370b60e84043eb50e5726bc000,"Katsina, Nigeria Governor Election Winner Garba Yakubu Lado",2,0.98,0.0106,0.0094,,2027-02-07T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x1930b920ec05c77490d59b359c1b2c7b79f241fda5203fea2406a2af087d8b00,"Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze",3,0.963,0.0083,0.0287,,2027-02-07T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0xaf5e899ef9d5a573cfaf7c9a21ba42f74862adecfef28f46684112a21a0db100,Pro Football: 2026-27 AP Comeback Player of the Year Winner Patrick Mahomes,6,0.954,0.0137,0.0323,,2027-03-01T04:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x2c797e8c5a61544cc9006ca030be86ea89a7be45e5fe7f133f247fd6ae760a00,Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in the Car,11,0.978,0.0083,0.0137,,2027-03-14T23:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.989,0.0025,0.0085,,2027-03-31T03:59:00Z
+2026-12-04T20:54:36Z,polymarket,0x5bd61b5b1709e79a557c5e5e82b9818470803aede8680c570eaffa2ece8fd500,2027 Wisconsin Supreme Court Election Winner Pedro Colón,2,0.99,0.0047,0.0053,,2027-04-07T03:59:00Z
