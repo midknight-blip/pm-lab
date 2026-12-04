@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-04",
+ "created": "2026-12-04T07:00:00Z",
+ "markets": [
+  {
+   "key": "poly:6765341",
+   "question": "Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Israeli election?",
+   "rules": "Legislative elections were held in Israel on October 27, 2026.\n\nThis market will resolve to the second individual who is officially tasked by the President of Israel with forming a government following the 2026 parliamentary election. \n\nExtensions of the first individual's mandate will not count as a second mandate. If the first individual is tasked with forming a government again, including via a petition of 61 members of the Knesset, this will not count; only a mandate given to a different individual will count as the second mandate.\n\nTo count for resolution, the individual must be formally tasked with forming a government by the President of Israel. Recommendations made to the President by parties or members of the Knesset, and the President's consultations, will not count toward the resolution of this market.\n\nIf no second individual is tasked with forming a government by December 31, 2027, 11:59 PM ET, this market will resolve to \u201cNo second mandate\u201d.\n\nIf the Knesset is dissolved or new elections are called before a second individual is tasked with forming a government, this market will resolve to \u201cNo second mandate\u201d.\n\nThe primary resolution source for this market will be offic",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXAALCC-26DEC05-T102.5",
+   "question": "American Airlines Credit Card Spend in November 2026 \u2014 Above 102.5",
+   "rules": "If the Carbon Arc American Airlines Credit Card Spend (November 2026) for November 2026 is above 102.5 , then the market resolves to Yes. For purposes of this market, determination will resolve on finalized Carbon Arc values recorded at 11:59 p.m. ET on the 4th calendar day after the end of the month covered by this market. For example, finalized Carbon Arc values for August will be recorded at 11:59 p.m. ET on September 4th.\n\nThe index measures year-over-year change, where 100 means American Airlines Credit Card Spend was equal to the same month last year. Values above 100 indicate growth and values below 100 indicate decline: for example, 103 = 3% more spend than year prior, 97 = 3% decline from year prior. The index is measured by Carbon Arc's aggregated U.S. credit and debit card transaction panel, matched to the same period of the prior year. The panel updates daily as new data arrives.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the underlying company. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-12T06:30:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXMEASLES-26-8500",
+   "question": "Measles cases in 2026? \u2014 Above 8500",
+   "rules": "If the number of measles in 2026 is above 8500, then the market resolves to Yes. ",
+   "close": "2026-12-31T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXRAINTPAM-26DEC-4",
+   "question": "Rain in Tampa in Dec 2026? \u2014 Above 4 inches",
+   "rules": "If the total precipitation at CLITPA in Tampa in Dec 2026 is strictly greater than 4 inches, then the market resolves to Yes. The monthly precipitation total in the first National Weather Service Daily Climate Report containing all calendar days of the month determines this market, subject to the material-error and revised-data provisions in the contract terms. Eligible markets may resolve Yes early if the latest NWS Daily Climate Report shows that month-to-date rainfall meets the market\u2019s threshold.",
+   "close": "2027-01-02T04:59:59Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "kalshi:KXGTA6UNITS-01JAN27-T50000000",
+   "question": "GTA VI \u00b7 Reported units sold before 2027 \u2014 At least 50 million",
+   "rules": "If Take-Two Interactive Software, Inc. (including Rockstar Games) publicly reports before January 1, 2027 that Grand Theft Auto VI has reached at least 50 million units sold-in, then the market resolves to Yes. If there is no data for the Underlying published by a Source Agency by the Expiration Date, all markets will resolve to No, unless a \"No data\" strike is listed, in which case the \"No data\" strike will resolve Yes and all others will resolve No.",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXNFLTD-26DEC06SFNYG-NYGDSINGLETARY26-1",
+   "question": "San Francisco vs New York G: Touchdowns \u2014 Devin Singletary: 1+",
+   "rules": "If Devin Singletary scores at least 1+ touchdowns in the San Francisco vs New York G Pro Football game originally scheduled for Dec 6, 2026, then the market resolves to Yes. The following market refers to Devin Singletary in the San Francisco vs New York G Pro Football game originally scheduled for Dec 6, 2026. If Devin Singletary is active but does not appear in any live play, the market settles to the fair market price before game start. Once Devin Singletary appears in at least one live play, even if nullified by penalty, the market settles based on touchdowns recorded. Touchdowns scored on fake punts or field goals by the offensive team do not count as a special teams touchdown.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-07T00:00:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXCPIYOY-26NOV-T3.6",
+   "question": "CPI YoY in November \u2014 Above 3.6%",
+   "rules": "If the Consumer Price Index (CPI) increases by more than 3.6% in the twelve months ending November 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes. In the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown",
+   "close": "2026-12-10T15:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXBTCY-27JAN0100-B42500",
+   "question": "Bitcoin price at the end of 2026 \u2014 40,000 to 44,999.99",
+   "rules": "If the simple average of the sixty seconds of CF Benchmarks' BRTI before 12 AM EST is between 40000.00-44999.99 at 12 AM EST on Jan 1, 2027, then the market resolves to Yes. Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+   "close": "2027-01-01T05:05:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:7485810",
+   "question": "Israel x Iran ceasefire continues through December 11?",
+   "rules": "This market will resolve to \"Yes\" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM Iran Standard Time (IRST). Otherwise this market will resolve to \u201cNo\u201d.\n\nA state of ceasefire will be considered to no longer be in effect between Israel and Iran if either Israel or Iran takes a qualifying military action against the other country between market creation and the listed date, 11:59 PM IRST.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range ",
+   "close": "2026-12-12T04:59:00Z",
+   "category": "other"
+  },
+  {
+   "key": "poly:7411745",
+   "question": "Will Donald Trump post 80-99 Truth Social posts from December 1 to December 8, 2026?",
+   "rules": "This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between December 1, 12:00 PM ET and December 8, 2026, 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nThe resolution source for this market is the \"Post Counter\" figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, Truth Social itself may be used as a secondary resolution source.",
+   "close": "2026-12-08T17:00:00Z",
+   "category": "culture"
+  }
+ ]
+}
