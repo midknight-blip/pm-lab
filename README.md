@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-05T20:35:52Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-05T21:31:45Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-05T13:39:10Z — 244 of 247 pairs priced
-- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-05T21:31:42Z — 246 of 246 pairs priced
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-05T20:35:51Z — Kalshi 159561 markets, Polymarket 21388 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1002 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1003 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 330
-- Positive pairs still in play: **517** (confirmed same bet: 30, not yet checked: 437)
-- Scans with at least one positive pair: 1001
+- Positive pairs still in play: **521** (confirmed same bet: 30, not yet checked: 441)
+- Scans with at least one positive pair: 1002
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -29,8 +29,8 @@ Running since 2026-10-14. 1002 scans so far. A pair counts as positive when buyi
 | KXSAUDIPLGAME-26DEC04AASFAI-AAS /  | no | +95.0¢ | +95.0¢ | 1 | 50 | 0 | >999% |
 | KXSAUDIPLGAME-26OCT19FAYAAS-FAY /  | unsure | +93.7¢ | +57.2¢ | 24 | 50 | 0 | >999% |
 | KXDFBPOKALSCORE-26OCT27BOCM05-BOC5M051 /  | unsure | +91.7¢ | +21.1¢ | 3 | 1 | 0 | >999% |
+| #2 US Netflix Movie this week? The Super Mari / Will "The Super Mario Galaxy Movie" be the #2 | no | +89.7¢ | +89.7¢ | 1 | 41 | 3 | >999% |
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | no | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
-| KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 45 run, 629 positive spreads seen; typical one lasted 735 sec, longest 120.0 min
 - Same-site bundles in the last 3 days: 79. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
