@@ -1,0 +1,31 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-05T07:52:45Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.97,0.01,0.02,20.0,2027-05-11T15:00:00Z
+2026-12-05T07:52:45Z,kalshi,KXGRAMMY-BRBS69,Grammy Winner: Best R&B Song,6,0.93,0.051,0.019,37.0,2027-02-08T04:59:00Z
+2026-12-05T07:52:45Z,kalshi,KXGRAMMY-BABNASR69,"Grammy Winner: Best Audio Book, Narration, and Storytelling Recording",7,0.94,0.031,0.029,35.31,2027-02-08T04:59:00Z
+2026-12-05T07:52:45Z,kalshi,KXWORDOFTHEYEAR-26DEC,Merriam-Webster Word of the Year 2026?,10,0.91,0.057,0.033,1.0,2026-12-31T15:00:00Z
+2026-12-05T07:52:45Z,polymarket,0xeef523c17eabcdf43a4cf5f0accbabf2d2d77eafa74b45239294dd940b36b100,How many 5.5 or above earthquakes worldwide November 30 - December 6? 7,7,0.962,0.0079,0.0301,,2026-12-06T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x5bc66a74bfbef1bb1692bebb9e72e51b54ea43643914211ecf86fc244659f600,November Inflation US - Annual 3.6%,5,0.97,0.0064,0.0236,,2026-12-10T13:30:00Z
+2026-12-05T07:52:45Z,polymarket,0x62f36b37c2918992fdf5b08e8d86ff130919b4db80e2225682de3c03d520de00,Who will be UFC Heavyweight champion at the end of 2026? Alex Pereira,3,0.981,0.0014,0.0176,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xb38af07dadc6678b1d2850d14e6d51c9d8481cfe2d9e8ba77b7969e0d1779300,"Richest person on December 31, 2026? Michael Dell",4,0.993,0.0002,0.0068,,2027-01-03T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x809e81d2ad9f4141c7dc615ca53153e169402415dd60e592e6ec360fed5ae200,League of Legends Global Power Rankings Post Worlds: Rank 1 BLG,6,0.981,0.0016,0.0174,,2027-01-15T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xd20be2f87f33e57cb3bedea195561725bd0b239cbb9a68cbb8dc365d9d219b00,#3 AI Lab end of December? (Style Control On) Anthropic,3,0.94,0.0252,0.0348,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x832b97540e925a5348a91203a275eb955645196bb5b0106c7750f7c91eb3cb00,LoL Offseason: Diable Next Team Bilibili Gaming,3,0.984,0.001,0.015,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x32c8b8b219a5130c5a34de5133bd60bc92f167b433026c0bb7301de0c30a7000,GPU rental prices (B200) end of 2026? $7.00+,3,0.976,0.0,0.024,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x1b7675c0829247fa1d818770fc0adf604a6e7863f530723f2188637d3f763d00,GPU rental prices (A100) end of December 2026? $1.00-$1.25,2,0.98,0.0,0.02,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x0e65170f996d5a57bfd020558238c4ec9da246368f4aee11cb718c22084cc900,OpenAI’s valuation end of December 2026? $1.00-$1.15T,2,0.958,0.0249,0.0171,,2026-12-31T17:00:00Z
+2026-12-05T07:52:45Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Jon Ossoff,7,0.989,0.0029,0.0081,,2026-12-31T17:00:00Z
+2026-12-05T07:52:45Z,polymarket,0xebe55e097f065c94a72edc69111ceccdb1e944c6880f92f41157212f386cea00,Which company has the best Text Arena Math AI model end of December? Anthropic,2,0.98,0.0147,0.0052,,2027-01-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x30fa12b34da5a1f198ccefcf379b89ca9392b89b669a022ffc3e509346248a00,Pro Football: 2026-27 Passing Touchdowns Leader Josh Allen,26,0.947,0.0201,0.0329,,2027-01-27T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xa8cba0039f41801c327419428ad901551dd2043e4d3d4b14f24f8c6e76a8d700,NCAA Football: 2027 National Champion USC Trojans,12,0.945,0.0359,0.0191,,2027-01-26T00:00:00Z
+2026-12-05T07:52:45Z,polymarket,0x7aa82c31937c91b1fc3d1f37ef60d3a0e8bded16eddd3c3cbcdd8e63dd606800,Which movie has biggest opening weekend in 2026? Avengers: Doomsday,3,0.991,0.0019,0.0071,,2027-02-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x4c39d2d8c7d06e8058b5835d69943a34f0988495222478e01e08de9ad6603b00,Eurozone Annual GDP Growth 2026 1.0-2.0%,9,0.99,0.0022,0.0078,,2027-02-01T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xf03660bae6e2031c0d651cc96e7ff4d1028ebf55c28d1a3c282dabd0d9141200,"Enugu, Nigeria Governor Election Winner James Ene Nwannaji",4,0.961,0.0176,0.0214,,2027-02-07T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xea6e8f0c4147807600d4d63d75900ee4cf02971a6a39f8e8f763f56d76934000,"Grammys 2027: Best Rap Song Winner girl, get up. - Doechii feat. SZA",4,0.96,0.007,0.033,,2027-02-07T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner La Perla - Rosalia & Yahritza Y Su Esencia,3,0.962,0.0042,0.0338,,2027-02-07T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.971,0.0076,0.0214,,2027-02-07T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x8d9cae4423b581276dd33b77d777397c91cb3debcd1154a4f6fca5b19816e200,Grammys 2027: Best R&B Solo Performance Winner Out the Window - Kehlani,3,0.972,0.0065,0.0215,,2027-02-07T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0xcf57918fac46ce701ab0df5cfd5290d6fc61c3370b60e84043eb50e5726bc000,"Katsina, Nigeria Governor Election Winner Garba Yakubu Lado",2,0.98,0.0106,0.0094,,2027-02-07T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x1930b920ec05c77490d59b359c1b2c7b79f241fda5203fea2406a2af087d8b00,"Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze",3,0.953,0.0087,0.0383,,2027-02-07T04:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x2c797e8c5a61544cc9006ca030be86ea89a7be45e5fe7f133f247fd6ae760a00,Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in the Car,11,0.957,0.0082,0.0348,,2027-03-14T23:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.989,0.0025,0.0085,,2027-03-31T03:59:00Z
+2026-12-05T07:52:45Z,polymarket,0x5bd61b5b1709e79a557c5e5e82b9818470803aede8680c570eaffa2ece8fd500,2027 Wisconsin Supreme Court Election Winner Pedro Colón,2,0.99,0.0047,0.0053,,2027-04-07T03:59:00Z
