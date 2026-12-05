@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-04T23:14:58Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-05T04:27:43Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-04T23:14:55Z — 241 of 247 pairs priced
-- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-05T04:27:40Z — 237 of 247 pairs priced
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-04T20:57:01Z — Kalshi 156167 markets, Polymarket 20623 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1000 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1001 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 330
-- Positive pairs still in play: **508** (confirmed same bet: 30, not yet checked: 428)
-- Scans with at least one positive pair: 999
+- Positive pairs still in play: **513** (confirmed same bet: 30, not yet checked: 433)
+- Scans with at least one positive pair: 1000
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -32,13 +32,13 @@ Running since 2026-10-14. 1000 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 | KXAFCCLGAME-26NOV02ITJAIN-ITJ /  | unsure | +81.2¢ | +6.7¢ | 18 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 43 run, 618 positive spreads seen; typical one lasted 690 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 74. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Fast-check sessions (every 15 sec): 44 run, 623 positive spreads seen; typical one lasted 705 sec, longest 120.0 min
+- Same-site bundles in the last 3 days: 60. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Argentina Official USD Exchange Rate end of 2026? 1450.00–1499.99 — 2 outcomes, +3.9¢ per $1
   - polymarket: SpaceX’s Market Cap end of December 2026? $1.40-$1.70T — 4 outcomes, +3.9¢ per $1
-  - polymarket: Grammys 2027: Best Latin Song Winner Hasta Jesus Tuvo Un Mal Dia - CA7 — 3 outcomes, +3.9¢ per $1
   - polymarket: Swiss Federal Council By-Election Winner Thomas Aeschi — 4 outcomes, +3.8¢ per $1
   - polymarket: Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze — 3 outcomes, +3.8¢ per $1
+  - polymarket: Next Senator in Klobuchar's Minnesota seat? Will Stancil — 6 outcomes, +3.8¢ per $1
 
 ## Forecast test
 
