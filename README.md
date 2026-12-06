@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-06T02:46:29Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-06T07:43:24Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-06T02:46:26Z — 229 of 246 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-05T20:35:51Z — Kalshi 159561 markets, Polymarket 21388 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-06T07:43:23Z — Kalshi 151910 markets, Polymarket 21634 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -29,16 +29,16 @@ Running since 2026-10-14. 1004 scans so far. A pair counts as positive when buyi
 | KXSAUDIPLGAME-26DEC04AASFAI-AAS /  | no | +95.0¢ | +95.0¢ | 1 | 50 | 0 | >999% |
 | KXSAUDIPLGAME-26OCT19FAYAAS-FAY /  | unsure | +93.7¢ | +57.2¢ | 24 | 50 | 0 | >999% |
 | KXDFBPOKALSCORE-26OCT27BOCM05-BOC5M051 /  | unsure | +91.7¢ | +21.1¢ | 3 | 1 | 0 | >999% |
-| #2 US Netflix Movie this week? The Super Mari / Will "The Super Mario Galaxy Movie" be the #2 | no | +89.8¢ | +89.8¢ | 2 | 50 | 3 | >999% |
+| KXNETFLIXRANKMOVIERUNNERUP-26DEC07-SUP /  | no | +89.8¢ | +89.8¢ | 2 | 50 | 3 | >999% |
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | no | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 45 run, 629 positive spreads seen; typical one lasted 735 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 79. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 77. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50 — 2 outcomes, +4.0¢ per $1
+  - polymarket: Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in  — 11 outcomes, +4.0¢ per $1
   - polymarket: Argentina Official USD Exchange Rate end of 2026? 1450.00–1499.99 — 2 outcomes, +3.9¢ per $1
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
   - polymarket: SpaceX’s Market Cap end of December 2026? $1.40-$1.70T — 4 outcomes, +3.9¢ per $1
-  - polymarket: Swiss Federal Council By-Election Winner Thomas Aeschi — 4 outcomes, +3.8¢ per $1
 
 ## Forecast test
 

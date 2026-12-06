@@ -1,0 +1,33 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-06T07:39:06Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.95,0.011,0.039,5.0,2027-05-11T15:00:00Z
+2026-12-06T07:39:06Z,kalshi,KXGRAMMY-BRBS69,Grammy Winner: Best R&B Song,6,0.94,0.051,0.009,37.0,2027-02-08T04:59:00Z
+2026-12-06T07:39:06Z,kalshi,KXGRAMMY-BABNASR69,"Grammy Winner: Best Audio Book, Narration, and Storytelling Recording",7,0.94,0.031,0.029,33.75,2027-02-08T04:59:00Z
+2026-12-06T07:39:06Z,kalshi,KXCRITICSHAIR-27,Critics Choice Awards: Best Hair and Makeup,7,0.94,0.053,0.007,12.76,2027-01-03T15:00:00Z
+2026-12-06T07:39:06Z,kalshi,KXNFLMOSTRECYDS-26DEC06HOUPIT,Houston vs Pittsburgh: Most Receiving Yards,9,0.91,0.057,0.033,5.0,2026-12-07T04:20:00Z
+2026-12-06T07:39:06Z,kalshi,KXNFLMOSTRECYDS-26DEC06CARMIN,Carolina vs Minnesota: Most Receiving Yards,6,0.93,0.051,0.019,5.0,2026-12-07T00:25:00Z
+2026-12-06T07:39:06Z,kalshi,KXNFLMOSTRSHYDS-26DEC06MIADEN,Miami vs Denver: Most Rushing Yards,2,0.94,0.032,0.028,5.0,2026-12-07T00:05:00Z
+2026-12-06T07:39:06Z,kalshi,KXNFLMOSTRECYDS-26DEC06LACTB,Los Angeles C vs Tampa Bay: Most Receiving Yards,10,0.93,0.062,0.008,3.0,2026-12-06T21:00:00Z
+2026-12-06T07:39:06Z,polymarket,0x293c6c10b539ddfdb866b9f376034c902755b7ac0526275496354590dbc14a00,Bank of Brazil decision in December? 25 bps increase,3,0.994,0.0002,0.0058,,2026-12-09T11:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x6c7fc1793fcf20266974b420e50c3518cf1278d06a35788927af339442f87c00,GNK Dinamo Zagreb vs. NK Osijek Draw (GNK Dinamo Zagreb vs. NK Osijek),2,0.96,0.0127,0.0273,,2026-12-06T17:00:00Z
+2026-12-06T07:39:06Z,polymarket,0x61b6264661cb1163c4791d232de82e311fb69e7f027783c71b97b6635f96b600,Central Bank of Chile decision in December No change,2,0.99,0.0046,0.0054,,2026-12-15T00:00:00Z
+2026-12-06T07:39:06Z,polymarket,0x0e7a8c9ec28c7cfefb536cbec6ea70a292d5a31a3c54b6fc378b1ec35bd05000,MLS: 2026 Western Conference Champion Vancouver Whitecaps FC,3,0.95,0.0244,0.0256,,2026-12-12T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x2a4a952b6008b8b88d0cfd0a62c522c69f993f5d3da13da94dd3a408cd9ed200,Where will Zelenskyy and Putin meet next before 2027? US,5,0.994,0.0,0.006,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x90022f6e860e22a5c9e67b65827511c64473606e159d7f4344b822981388d700,#1 Searched Passing on Google 2026? Dolly Parton,19,0.968,0.0034,0.0286,,2027-04-01T03:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x4f5a85d9ed8f13ee723cb30e29ba3c3fa9cd08f207cae5c8acc3cd8752c68800,South Korea Annual Inflation 2026 2.7% to 2.9%,3,0.971,0.0059,0.0231,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x92fa5dc99566487b91775a40218e3462b16f4d35ae795fb2495c7613fd7bf000,How many different countries will Israel strike in 2026? 10,5,0.987,0.0,0.013,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x832b97540e925a5348a91203a275eb955645196bb5b0106c7750f7c91eb3cb00,LoL Offseason: Diable Next Team Bilibili Gaming,2,0.981,0.001,0.018,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Alexandria Ocasio-Cortez,2,0.98,0.0027,0.0173,,2026-12-31T17:00:00Z
+2026-12-06T07:39:06Z,polymarket,0x62f36b37c2918992fdf5b08e8d86ff130919b4db80e2225682de3c03d520de00,Who will be UFC Heavyweight champion at the end of 2026? Alexander Volkov,2,0.982,0.0011,0.0169,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x4654cc7160ee30b0be307c523592288cf8b1c2297016574ab4f36c7a07802500,Who will be UFC Welterweight champion at the end of 2026? Michael Morales,2,0.986,0.0009,0.0131,,2027-01-01T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x4ca863cbfdb98cc28e6a6de05377045bf2b42c2e926f3a1021fcb84c7755e400,Largest IPO by market cap in 2026? SpaceX,3,0.991,0.0006,0.0084,,2027-01-02T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x689ca936e16405fd266ec01589a4c5d0c71692fe34037f1e542954be3c4eb300,Pro Football: 2026-27 Scrimmage Touchdowns Leader Travis Kelce,7,0.966,0.0117,0.0223,,2027-01-27T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0xb8941550c5f0f615b6f1e1fee3a1a0472b22d068c01a73a9248eb61f31519c00,Japan Core CPI YoY in 2026 ≤1.9%,4,0.99,0.0016,0.0084,,2027-04-01T03:59:00Z
+2026-12-06T07:39:06Z,polymarket,0xea6e8f0c4147807600d4d63d75900ee4cf02971a6a39f8e8f763f56d76934000,"Grammys 2027: Best Rap Song Winner girl, get up. - Doechii feat. SZA",4,0.98,0.0072,0.0128,,2027-02-07T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner La Perla - Rosalia & Yahritza Y Su Esencia,3,0.961,0.0042,0.0348,,2027-02-07T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.972,0.0075,0.0205,,2027-02-07T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x251ee2b11596250bd55a7cec766ab54e03532b9eb4a307a057c46746435a0700,Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas,3,0.986,0.0054,0.0086,,2027-02-07T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x1930b920ec05c77490d59b359c1b2c7b79f241fda5203fea2406a2af087d8b00,"Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze",3,0.983,0.0075,0.0095,,2027-02-07T04:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x2c797e8c5a61544cc9006ca030be86ea89a7be45e5fe7f133f247fd6ae760a00,Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in the Car,11,0.952,0.0081,0.0399,,2027-03-14T23:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x7646b68c7bbc14ad377315cfdd6bd0cd65b9e14e2cafe32cfe76abe202e70800,Republican nomination odds leader on March 31? Marco Rubio,6,0.991,0.0039,0.0051,,2027-03-31T16:00:00Z
+2026-12-06T07:39:06Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Liberia,4,0.989,0.0025,0.0085,,2027-03-31T03:59:00Z
+2026-12-06T07:39:06Z,polymarket,0x5bd61b5b1709e79a557c5e5e82b9818470803aede8680c570eaffa2ece8fd500,2027 Wisconsin Supreme Court Election Winner Pedro Colón,2,0.97,0.0049,0.0251,,2027-04-07T03:59:00Z
