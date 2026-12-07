@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-07",
+ "created": "2026-12-07T22:50:54Z",
+ "markets": [
+  {
+   "key": "kalshi:KXNCAAFGAME-26DEC19TTUMIA-TTU",
+   "question": "Texas Tech vs Miami (FL) \u2014 Texas Tech",
+   "rules": "If Texas Tech wins the Texas Tech vs Miami (FL) college football game originally scheduled for Dec 19, 2026, then the market resolves to Yes. If the game is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is cancelled or not started within 48 hours of its originally scheduled start, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the NCAA. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-20T03:30:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "poly:1811265",
+   "question": "Pete Hegseth out as Secretary of Defense by December 31?",
+   "rules": "This market will resolve to \u201cYes\u201d if Pete Hegseth ceases to be U.S. Secretary of Defense for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn announcement of Pete Hegseth's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from Pete Hegseth and the U.S. government; however, a consensus of credible reporting may also be used.",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXCLAUDE-OPUS56-26DEC11",
+   "question": "When will Anthropic release Opus 5.6+? \u2014 Before Dec 11, 2026",
+   "rules": "If Anthropic releases Opus 5.6 before Dec 11, 2026, then the market resolves to Yes. Release must be to the public, outside of a closed beta, though limiting it to a high-cost subscription tier is acceptable. A qualifying model is an Anthropic Claude model whose official name or model identifier includes \u201cOpus\u201d and designates version 5.6 or higher, including later generations such as Opus 6.",
+   "close": "2026-12-18T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXAAAGASW-26DEC14-3.3600",
+   "question": "US gas prices this week \u2014 Above 3.3600",
+   "rules": "If average regular gas prices for United States are strictly greater than $3.3600 on Dec 14, 2026 according to AAA, then the market resolves to Yes. ",
+   "close": "2026-12-14T15:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXROLEINPRODUCTIONDOOMSDAY-BRI",
+   "question": "Avengers: Doomsday Cast \u2014 Brie Larson as Captain Marvel?",
+   "rules": "If Brie Larson performs / is announced as Captain Marvel in Avengers: Doomsday, then the market resolves to Yes. For the purposes of this Contract, Brie Larson satisfies the Payout Criterion if either:\n\nOfficial Announcement:\nBrie Larson is officially announced, confirmed, or publicly credited as cast to perform Captain Marvel in Avengers: Doomsday, regardless of whether the performance ultimately occurs; OR\n\nActual Performance:\nBrie Larson appears on stage, on screen, or in recorded content as Captain Marvel in any official performance, showing, or release of Avengers: Doomsday.\n\nAdditional clarification(s):\n\nIf Avengers: Doomsday is entirely cancelled or abandoned before any official performance or release occurs, but Brie Larson was officially announced in Captain Marvel, the Contract will resolve to \u201cYes.\u201d\n\nIf multiple people are announced for Captain Marvel (e.g., alternating cast, dual casting), and Brie Larson is among them, the Contract will resolve to \u201cYes.\u201d\n\nThe Contract may resolve to \u201cNo\u201d prior to the Expiration Date if:\n(a) Avengers: Doomsday is cancelled or completes its run without Brie Larson being announced or performing in Captain Marvel, or\n(b) another person is ",
+   "close": "2027-01-02T04:59:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXJENSENOUT-26-01JUL27",
+   "question": "Jensen out as NVIDIA CEO? \u2014 Before Jul 1, 2027",
+   "rules": "If the CEO of NVIDIA Corporation leaves before Jul 1, 2027, then the market resolves to Yes. The CEO must actually leave their position for the market to resolve as Yes, rather than merely announcing it.",
+   "close": "2026-12-31T15:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "poly:1339768",
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "rules": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) between November 24, 2025, 14:00 and December 31, 2026, 23:59 in the ET timezone has a final \"Low\" price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.\n",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:6831497",
+   "question": "US x Iran Effective Ceasefire by December 31?",
+   "rules": "This market will resolve to \u201cYes\u201d if a continuous 14-day period during which the United States does not take a qualifying military action against Iran is completed, where the first day of that period is between market creation and the specified date (Iran Standard Time). Otherwise, this market will resolve to \u201cNo.\u201d\n\nThe first day of the 14-day period will be the calendar date (Iran Standard Time) after the most recent qualifying military action. Military actions occurring before market creation are not qualifying military actions. Where no qualifying military action has occurred after market creation, the first day of the 14-day period will be the date of market creation (Iran Standard Time). The period runs through 11:59 PM Iran Standard Time on the 14th calendar day.\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualif",
+   "close": "2026-12-31T20:29:00Z",
+   "category": "other"
+  },
+  {
+   "key": "poly:7399429",
+   "question": "Will Troy Jackson be TIME Person of the Year 2026?",
+   "rules": "This market will resolve to \u201cYes\u201d if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to \u201cNo\u201d.\n\nA listed option will be considered TIME Person of the Year if they/it are explicitly named as Person of the Year. \n\nAdditionally, the following rules apply:\n\nIf multiple people are explicitly named person of the year, both people will be considered TIME Person of the Year.\n\nIf the TIME Person of the Year is a concept, group or thing, a person may still be considered Person of the Year if they are also explicitly named person of the year, or if they are directly associated with the concept, group or thing named as person of the Year and are pictured on any official TIME cover announcing the Person of the Year. For example, in 2025 when TIME Person of the Year was \u201cArchitects of AI\u201d the option for Sam Altman would have resolved to \u201cYes\u201d as he was associated with the concept and is pictured on the Cover. However, if Sam Altman were Person of the Year, and ChatGPT was shown on the cover, this would not qualify for ChatGPT because ChatGPT is not a person.\n\nIf the TIME Person of the Year is a specific concept, group, entity, or",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "culture"
+  },
+  {
+   "key": "kalshi:KXPJMWESTW-04DEC26-T40",
+   "question": "PJM Western Hub average real-time power price (Week 50) \u2014 Above $40/MWh",
+   "rules": "If the all-hours average real-time power price at PJM Western Hub is above $40/MWh for the week ending December 11, 2026, then the market resolves to Yes. Period: December 4, 2026 at 5:00 PM EST to December 11, 2026 at 5:00 PM EST. Includes the start; excludes the end.\nSource: PJM Data Miner 2\u2019s verified hourly real-time total LMPs. Intervals follow their Eastern-time start times; repeated daylight-saving hours count separately.\nCalculation: Simple average of all applicable hourly prices, including negative prices. Round the average to two decimals, with exact halves away from zero. Equality resolves No.\nTrading closes: December 11, 2026 at 4:59 PM EST. The final delivery interval still counts.\nPrice versions: Use first published applicable prices. Later corrections count only if published before expiration and accepted by the Exchange as correcting a material error. Exclude unverified, estimated, indicative and forecast prices.\nMissing data: Do not fill missing prices. At expiration, average the available prices if at least 95% of required intervals are available. Below 95%, resolve only if the available data establishes the outcome regardless of missing values; otherwise, settle ",
+   "close": "2026-12-11T22:00:00Z",
+   "category": "commodities"
+  }
+ ]
+}
