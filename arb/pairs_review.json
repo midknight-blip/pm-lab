@@ -2338,5 +2338,45 @@
   "status": "different",
   "note": "Polymarket also pays Yes if person is associated with a named group/concept; Kalshi requires the person be named",
   "checked": "2026-12-03"
+ },
+ "KXSAUDIPLGAME-26DEC04AASFAI-AAS|7476678": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-07"
+ },
+ "KXNETFLIXRANKMOVIERUNNERUP-26DEC07-SUP|7546952": {
+  "status": "different",
+  "note": "Kalshi uses the US Top 10, Polymarket the global English list",
+  "checked": "2026-12-07"
+ },
+ "KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC|7502015": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-07"
+ },
+ "KXNETFLIXRANKSHOWRUNNERUP-26DEC07-PRI|7546993": {
+  "status": "different",
+  "note": "Kalshi uses the US Top 10, Polymarket the global English list",
+  "checked": "2026-12-07"
+ },
+ "KXAFCCLGAME-26DEC08ALGALN-ALG|7576528": {
+  "status": "different",
+  "note": "Kalshi: Al Gharafa wins; Poly: Al Nassr wins. A draw makes both No",
+  "checked": "2026-12-07"
+ },
+ "KXAFCCLGAME-26DEC07SADQUW-SAD|7582997": {
+  "status": "different",
+  "note": "Kalshi: Al Sadd wins; Poly: Al Quwa wins. A draw makes both No",
+  "checked": "2026-12-07"
+ },
+ "KXRANKLISTGOOGLESEARCH-26DEC-ERL|3251322": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-07"
+ },
+ "KXSNOWNYE-31DEC26-MKE|7592449": {
+  "status": "different",
+  "note": "Kalshi counts a trace as Yes; Polymarket needs 0.1in or more",
+  "checked": "2026-12-07"
  }
 }
