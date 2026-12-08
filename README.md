@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T18:36:49Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T22:05:12Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-08T10:33:09Z — 244 of 244 pairs priced
-- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-08T22:05:10Z — 244 of 247 pairs priced
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-08T18:36:49Z — Kalshi 128789 markets, Polymarket 20503 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1010 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1011 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 335
-- Positive pairs still in play: **527** (confirmed same bet: 30, not yet checked: 444)
-- Scans with at least one positive pair: 1009
+- Positive pairs still in play: **529** (confirmed same bet: 30, not yet checked: 446)
+- Scans with at least one positive pair: 1010
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1010 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 47 run, 641 positive spreads seen; typical one lasted 795 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 88. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
-  - polymarket: GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50 — 2 outcomes, +4.0¢ per $1
+- Same-site bundles in the last 3 days: 77. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in  — 11 outcomes, +4.0¢ per $1
   - polymarket: NFL Regular Season Completion Percentage Leader (2026) Joe Burrow — 13 outcomes, +4.0¢ per $1
   - polymarket: November Inflation US - Annual 3.8% — 4 outcomes, +4.0¢ per $1
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
+  - kalshi: Tyreek Hill's Next Team — 32 outcomes, +3.9¢ per $1
 
 ## Forecast test
 
