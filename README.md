@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-07T23:57:17Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T00:44:54Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -42,8 +42,8 @@ Running since 2026-10-14. 1009 scans so far. A pair counts as positive when buyi
 
 ## Forecast test
 
-- Forecasts made: 135, settled: 113, still open: 22
-- Accuracy score (lower is better): Claude 0.169, market 0.118 → so far the market is more accurate; gap +0.051 (± 0.015). Needs ~100 settled before this means much.
+- Forecasts made: 144, settled: 115, still open: 30
+- Accuracy score (lower is better): Claude 0.170, market 0.120 → so far the market is more accurate; gap +0.049 (± 0.015). Needs ~100 settled before this means much.
 - Paper bets (when Claude disagreed by 5+ points): 79 bets, $25.20 staked, result $-3.05 (-12%)
 
 ---
