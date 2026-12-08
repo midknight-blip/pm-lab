@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T10:33:11Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T18:36:49Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-08T10:33:09Z — 244 of 244 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-08T02:08:19Z — Kalshi 136381 markets, Polymarket 21555 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-08T18:36:49Z — Kalshi 128789 markets, Polymarket 20503 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -32,8 +32,8 @@ Running since 2026-10-14. 1010 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 46 run, 635 positive spreads seen; typical one lasted 750 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 77. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Fast-check sessions (every 15 sec): 47 run, 641 positive spreads seen; typical one lasted 795 sec, longest 120.0 min
+- Same-site bundles in the last 3 days: 88. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50 — 2 outcomes, +4.0¢ per $1
   - polymarket: Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in  — 11 outcomes, +4.0¢ per $1
   - polymarket: NFL Regular Season Completion Percentage Leader (2026) Joe Burrow — 13 outcomes, +4.0¢ per $1
