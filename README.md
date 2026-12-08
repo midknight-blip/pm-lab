@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T00:44:54Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-08T02:08:20Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-07T23:57:15Z — 236 of 241 pairs priced
-- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-07T08:22:47Z — Kalshi 133285 markets, Polymarket 21990 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-08T02:08:19Z — Kalshi 136381 markets, Polymarket 21555 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1009 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 45 run, 629 positive spreads seen; typical one lasted 735 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 78. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 86. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50 — 2 outcomes, +4.0¢ per $1
   - polymarket: Oscars 2027: Best Animated Short Film Winner With Tapes and Toasts in  — 11 outcomes, +4.0¢ per $1
   - polymarket: NFL Regular Season Completion Percentage Leader (2026) Joe Burrow — 13 outcomes, +4.0¢ per $1
