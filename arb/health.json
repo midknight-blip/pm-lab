@@ -1,9 +1,9 @@
 {
- "last_scan": "2026-12-08T22:05:10Z",
+ "last_scan": "2026-12-09T06:45:17Z",
  "pairs_watched": 247,
- "pairs_priced": 244,
- "rows": 405,
- "positive_now": 12,
- "best_edge_now": 0.5202,
+ "pairs_priced": 236,
+ "rows": 404,
+ "positive_now": 13,
+ "best_edge_now": 0.6566,
  "error": null
 }
