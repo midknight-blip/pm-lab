@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-09T11:32:48Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-09T22:06:54Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-09T06:45:17Z — 236 of 247 pairs priced
+- Last scan: 2026-12-09T22:06:51Z — 234 of 246 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-09T11:32:47Z — Kalshi 136002 markets, Polymarket 20412 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1012 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1013 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 335
-- Positive pairs still in play: **530** (confirmed same bet: 30, not yet checked: 447)
-- Scans with at least one positive pair: 1011
+- Positive pairs still in play: **536** (confirmed same bet: 30, not yet checked: 453)
+- Scans with at least one positive pair: 1012
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1012 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 47 run, 641 positive spreads seen; typical one lasted 795 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 77. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 62. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: NFL Regular Season Completion Percentage Leader (2026) Joe Burrow — 13 outcomes, +4.0¢ per $1
   - polymarket: November Inflation US - Annual 3.8% — 4 outcomes, +4.0¢ per $1
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
