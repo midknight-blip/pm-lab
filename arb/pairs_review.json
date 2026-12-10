@@ -2378,5 +2378,45 @@
   "status": "different",
   "note": "Kalshi counts a trace as Yes; Polymarket needs 0.1in or more",
   "checked": "2026-12-07"
+ },
+ "KXUKRPLGAME-26DEC12LIVDYK-TIE|7555704": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-10"
+ },
+ "KXCBDECISIONINDIA-27FEB04-H25P|6404235": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-10"
+ },
+ "KXCBDECISIONAUSTRALIA-27FEB08-H25P|6404240": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-10"
+ },
+ "KXAFCCLGAME-26DEC07WASITJ-WAS|7580707": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not shown",
+  "checked": "2026-12-10"
+ },
+ "KXEPLGAME-26DEC20SUNCRY-CRY|7709573": {
+  "status": "different",
+  "note": "Different games: Kalshi is the Dec 20 EPL match, Polymarket the Dec 16 Carabao Cup tie",
+  "checked": "2026-12-10"
+ },
+ "KXEPLGAME-26DEC20SUNCRY-SUN|7709575": {
+  "status": "different",
+  "note": "Different games: Kalshi is the Dec 20 EPL match, Polymarket the Dec 16 Carabao Cup tie",
+  "checked": "2026-12-10"
+ },
+ "KXSNOWNYE-31DEC26-CLE|7592460": {
+  "status": "different",
+  "note": "Kalshi counts a trace as Yes; Polymarket needs 0.1in or more",
+  "checked": "2026-12-10"
+ },
+ "KXSNOWNYE-31DEC26-NYC|7592446": {
+  "status": "different",
+  "note": "Kalshi counts a trace as Yes; Polymarket needs 0.1in or more",
+  "checked": "2026-12-10"
  }
 }
