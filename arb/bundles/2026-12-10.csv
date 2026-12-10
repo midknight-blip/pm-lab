@@ -1,0 +1,23 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-10T03:09:21Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.95,0.011,0.039,5.0,2027-05-11T15:00:00Z
+2026-12-10T03:09:21Z,kalshi,KXGRAMMY-BABNASR69,"Grammy Winner: Best Audio Book, Narration, and Storytelling Recording",7,0.94,0.031,0.029,33.75,2027-02-08T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x34b940ffee91cbe5d74c478a9d892081e6e0cb569fbfa5b47d756f8cc62ada00,University of Michigan Consumer Sentiment - December 2026 53.0 to 55.9,4,0.989,0.0054,0.0056,,2026-12-18T06:00:00Z
+2026-12-10T03:09:21Z,polymarket,0x1a4ea613a85c3f5fe4fe58baa0d28977caf7c394ffa5aaf6d9b4b5ceaf0b9000,Next Gemini Carbon (4.1+) released on...? December 16,14,0.977,0.0074,0.0156,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Jon Ossoff,3,0.965,0.0006,0.0344,,2026-12-31T17:00:00Z
+2026-12-10T03:09:21Z,polymarket,0x9bfa03ca8978d4f7d61f19be59ddb05eb17e11b38440473adf23a564eda69b00,Jensen Huang resigned or removed & Nvidia above $4T end of 2026? Resigned/removed; Over $4T,2,0.98,0.0098,0.0102,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x23f22a07cdf0289e4bd88261329ef6841128d4d53ae3bf303dcfc7463b22da00,Oura IPO Closing Market Cap <$7.5B,3,0.988,0.001,0.011,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x6884dc0fd4c05a6d49396c20e788204c6564d91e5044b9f1b83c3b0b9803b500,How many votes will Hakeem Jeffries get on first ballot? 270-274,5,0.958,0.0056,0.0364,,2027-01-04T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x7b024853bdcb07c9e01281fdcba9a7caef41933bc67ab6a498f16405b4687600,Second-best AI Agent Lab end of December? Google,7,0.972,0.0053,0.0227,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x4654cc7160ee30b0be307c523592288cf8b1c2297016574ab4f36c7a07802500,Who will be UFC Welterweight champion at the end of 2026? Islam Makhachev,3,0.994,0.0009,0.0051,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x32c8b8b219a5130c5a34de5133bd60bc92f167b433026c0bb7301de0c30a7000,GPU rental prices (B200) end of 2026? $5.00-$5.50,3,0.99,0.0,0.01,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0xa166c744b1d40c2831d42d3d83723c10be3e6cfb98ecbe5e72d4f3e67b7ec600,Which company has the best Code Arena WebDev AI model end of December? ByteDance,10,0.977,0.0065,0.0165,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0xc59ddc8893a97d349d60e88095c2873a2fb4e6fd93fe3dfd8e749671fd3f8900,How many US aircraft carriers in CENTCOM on December 31? 0,3,0.967,0.0,0.033,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0xff63b3ff3e246ec104bbc1bf6a2466262d635b4535a0ea01165d3ea0ed094c00,F1: Action of the Year Lewis Hamilton,2,0.956,0.0133,0.0307,,2027-01-01T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x2c75477687ed2d2b07dd4500a128c22c2f69cb1d455982969b21a3029fa86300,Pro Football: 2026-27 Rushing Yards Leader Jahmyr Gibbs,3,0.937,0.0266,0.0364,,2027-01-27T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0xd934f8d719ccadb2a95f8b571f2458e0f566436f8778021136816e7641900700,"Niger, Nigeria Governor Election Winner Mohammed Umaru Bago",3,0.98,0.0057,0.0143,,2027-02-07T04:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x335178726e90b6757c34c9b3587e052b19826aeb44011f251ff3b09421105000,Grammys 2027: Best R&B Song Winner What You Need - Tems,4,0.987,0.007,0.006,,2027-02-07T23:59:00Z
+2026-12-10T03:09:21Z,polymarket,0xea6e8f0c4147807600d4d63d75900ee4cf02971a6a39f8e8f763f56d76934000,"Grammys 2027: Best Rap Song Winner girl, get up. - Doechii feat. SZA",4,0.97,0.0073,0.0227,,2027-02-07T23:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x1c099d84cf62659ad91a23ea61e0da955cc81bae8a7a48911808e21931f8ea00,Grammys 2027: Best Latin Song Winner La Perla - Rosalia & Yahritza Y Su Esencia,3,0.96,0.0042,0.0358,,2027-02-07T23:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x251ee2b11596250bd55a7cec766ab54e03532b9eb4a307a057c46746435a0700,Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas,3,0.956,0.0053,0.0387,,2027-02-07T23:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x83359e181c4f74e0849b3e1042c3aa6bc60d87beb2df934d475921c4739e7f00,Grammys 2027: Best Dance Pop Recording Winner Life Boat. - RAYE,3,0.98,0.0064,0.0136,,2027-02-07T23:59:00Z
+2026-12-10T03:09:21Z,polymarket,0x7113bbb263a7caba1ae78799d11a8cecb75088e464f8f51751a304cb99ca1f00,AFCON 2027 Qualifying: Group K Winner Rwanda,4,0.981,0.0028,0.0162,,2027-03-31T03:59:00Z

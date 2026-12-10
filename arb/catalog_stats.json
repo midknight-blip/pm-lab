@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T11:32:47Z",
- "kalshi_events": 17579,
- "kalshi_markets": 136002,
- "poly_markets_binary": 20412,
- "poly_markets_all": 23899,
+ "updated": "2026-12-10T03:11:40Z",
+ "kalshi_events": 18022,
+ "kalshi_markets": 144384,
+ "poly_markets_binary": 20187,
+ "poly_markets_all": 23177,
  "pairs": 250,
- "bundles_found": 26,
+ "bundles_found": 22,
  "poly_paging": "5 weekly windows hit the page limit",
- "seconds": 141
+ "seconds": 139
 }
