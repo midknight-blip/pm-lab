@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-11",
+ "created": "2026-12-11T02:36:45Z",
+ "markets": [
+  {
+   "key": "kalshi:KXSUEZWEEKLY-26DEC13-T320",
+   "question": "Traffic through the Suez Canal? (12/7 - 12/13) \u2014 Above 320",
+   "rules": "If the number of transit calls through the Suez Canal as reported by the IMF PortWatch is above 320 from Dec 7, 2026 to Dec 13, 2026, then the market resolves to Yes. The total is calculated by summing daily counts from Dec 7, 2026 to Dec 13, 2026.",
+   "close": "2026-12-15T21:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXUFCFIGHT-26DEC12OLILOP-OLI",
+   "question": "335: Charles Oliveira vs Diego Lopes \u2014 Charles Oliveira",
+   "rules": "If Charles Oliveira  wins the Charles Oliveira vs Diego Lopes professional MMA fight originally scheduled for Dec 12, 2026, then the market resolves to Yes. If the fight ends in a draw/no contest, both markets will resolve to $0.50. Note that any revisions after Expiration will not be considered. Therefore, if a fighter is disqualified, removed, or the official result of the fight is reversed or changed in any way after the Contract expires, that will not impact resolution. If the fight is postponed but begins within 48 hours of its originally scheduled start time, the market will remain open and resolve based on the official final result. If the fight is cancelled or not started within 48 hours of its originally scheduled start, both markets will resolve to a fair price.\n\nThis market and these products have not been endorsed by Zuffa LLC, d/b/a Ultimate Fighting Championship, UFC. Any references to the \u201cUFC,\u201d or any other associated marks are descriptive only, and do not indicate an endorsement of this product or any affiliation between Zuffa and Kalshi.",
+   "close": "2026-12-13T08:20:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXANTHVREQ-12DEC26-T9P5",
+   "question": "Anthropic share of requests on Dec 12, 2026 (Vercel) \u2014 Above 9.5%",
+   "rules": "If the Anthropic Vercel share of AI Gateway requests across the top labs for Dec 12, 2026 is above 9.5%, then the market resolves to Yes. This event resolves using the Anthropic Vercel share of AI Gateway requests across the top labs, rounded to one decimal. At 10:00 AM ET on Dec 13, 2026, Kalshi will use the chart's updated value for Dec 12, 2026. \n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with Vercel. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-13T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXAAAGASMIN-26DEC31-3.40",
+   "question": "How low will US gas prices get in 2026? \u2014 Below $3.40",
+   "rules": "If AAA reports that the price of national average regular gas for the US is less than $3.40 at any time from Issuance through Dec 31, 2026, inclusive, then the market resolves to Yes. Please note: This market only considers AAA prices posted from Issuance (March 23, 2026) through December 31, 2026, inclusive; prices reported earlier in 2026 do not count.",
+   "close": "2027-01-01T06:45:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXRAIN-26DEC11-SFO",
+   "question": "Where will it rain on Dec 11, 2026? \u2014 San Francisco",
+   "rules": "If the total precipitation at CLISFO in San Francisco in Dec 11, 2026 is strictly greater than 0 inches, then the market resolves to Yes. Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market as reported by the Weather Company.\n\nReading weather data\nData for CLISFO can be found at https://weather.com/kalshi.\n\u201cTrace\u201d amounts (T) and missing daily precipitation values are counted as 0 inches. ",
+   "close": "2026-12-13T04:59:59Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "kalshi:KXUBERAPP-07JAN27-T100P5",
+   "question": "Uber app download growth in December 2026 \u2014 Above 100.5",
+   "rules": "If the Carbon Arc growth index for app downloads for Uber is above 100.5 index points at December 2026, the market resolves to Yes. This market uses the first Growth value Carbon Arc publishes for Uber once December 2026 appears as a completed month in the Historical view of the specified App Prism, rounded to one decimal place. Carbon Arc expects December 2026 app download data to be complete on January 7, 2027. If publication is delayed, determination will wait for that value until the market expires. If reliable data is still unavailable at expiration, the contract\u2019s no-data rules apply.\n\nThe index measures year-over-year change in downloads for Uber. A value of 100 means downloads matched the same month last year, 103 means 3% more downloads, and 97 means 3% fewer. Carbon Arc calculates the index from its Daily App Downloads data. Source: https://www.carbonarc.ai/prisms?prism=8cd5a592-fb87-453b-8430-6ca25a2f86e9&entity=Uber%20-%20Request%20a%20ride\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the underlying company. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-07T15:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXRT-AVE-60",
+   "question": "Avengers: Doomsday: Rotten Tomatoes score \u2014 Above 60",
+   "rules": "If Avengers: Doomsday has a Tomatometer score of above 60 on the Monday after wide release at 10:00 AM ET, then the market resolves to Yes. The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+   "close": "2026-12-21T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXETHMINY-27JAN01-1250",
+   "question": "How low will Ethereum get in 2026? \u2014 Below $1,250.00",
+   "rules": "If the spot price of Ethereum in U.S. dollars is below 1250.00 by Jan 1, 2027 at 12:00AM ET, then the market resolves to Yes. The Ethereum price is measured using the CF Ethereum Real-Time Index (ETHUSD_RTI) with a trimmed mean calculation that excludes the top 20% and bottom 20% of minute-by-minute values between market issuance and the target time. The market resolves based on whether the trimmed mean price reaches the specified level by the deadline. If no data is available at expiration, the market resolves to No. Price data from CF Benchmarks is considered authoritative and revisions after expiration do not affect market resolution.",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:6317343",
+   "question": "Will Trump meet with Fl\u00e1vio Bolsonaro in 2026?",
+   "rules": "This market will resolve to \"Yes\" if Donald Trump meets with Fl\u00e1vio Bolsonaro between October 27, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nAn exchange of words, handshake, direct conversation, or other clear personal interaction between the named individuals will qualify as a meeting. Merely standing in proximity, making eye contact, or being present in the same room or event without direct interaction will not qualify.\n\nA meeting is defined as any encounter where both listed individual and Trump are present and interact with each other in person.\n\nThe resolution source will be a consensus of credible reporting.",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "other"
+  },
+  {
+   "key": "kalshi:KXBRENTMON-26DEC3117-T91.99",
+   "question": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST? \u2014 Above $91.99",
+   "rules": "If the close price of the 1-minute candlestick for brent crude oil on December 31, 2026 at 5:00 PM EST is above 91.99 USD/Bbl, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market.",
+   "close": "2026-12-31T22:00:00Z",
+   "category": "commodities"
+  }
+ ]
+}
