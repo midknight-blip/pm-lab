@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-10T01:42:40Z",
- "forecasts_made": 144,
+ "updated": "2026-12-11T04:41:49Z",
+ "forecasts_made": 154,
  "awaiting_price": 0,
- "pending": 26,
+ "pending": 31,
  "void": 0,
  "all": {
-  "n": 118,
-  "brier_claude": 0.1723,
-  "brier_market": 0.1194,
-  "claude_minus_market": 0.0529,
+  "n": 126,
+  "brier_claude": 0.1753,
+  "brier_market": 0.1173,
+  "claude_minus_market": 0.058,
   "std_error": 0.0155,
-  "paper_bets": 82,
-  "paper_staked": 25.82,
-  "paper_pnl": -3.689,
-  "paper_roi": -0.143,
-  "bet_wins": 23
+  "paper_bets": 88,
+  "paper_staked": 27.7,
+  "paper_pnl": -4.638,
+  "paper_roi": -0.167,
+  "bet_wins": 24
  },
  "disagree_10pts_plus": {
-  "n": 63,
-  "brier_claude": 0.2114,
-  "brier_market": 0.1181,
-  "claude_minus_market": 0.0933,
-  "std_error": 0.0277,
-  "paper_bets": 61,
-  "paper_staked": 18.89,
-  "paper_pnl": -3.555,
-  "paper_roi": -0.188,
-  "bet_wins": 16
+  "n": 69,
+  "brier_claude": 0.2161,
+  "brier_market": 0.1157,
+  "claude_minus_market": 0.1004,
+  "std_error": 0.0269,
+  "paper_bets": 66,
+  "paper_staked": 20.6,
+  "paper_pnl": -4.324,
+  "paper_roi": -0.21,
+  "bet_wins": 17
  },
  "by_category": {
   "climate and weather": {
@@ -78,16 +78,16 @@
    "bet_wins": 0
   },
   "economics": {
-   "n": 10,
-   "brier_claude": 0.2371,
-   "brier_market": 0.1755,
-   "claude_minus_market": 0.0616,
-   "std_error": 0.0473,
-   "paper_bets": 6,
-   "paper_staked": 2.04,
-   "paper_pnl": -1.122,
-   "paper_roi": -0.55,
-   "bet_wins": 1
+   "n": 14,
+   "brier_claude": 0.2261,
+   "brier_market": 0.1462,
+   "claude_minus_market": 0.0799,
+   "std_error": 0.05,
+   "paper_bets": 9,
+   "paper_staked": 3.28,
+   "paper_pnl": -1.4,
+   "paper_roi": -0.427,
+   "bet_wins": 2
   },
   "elections": {
    "n": 6,
@@ -126,15 +126,15 @@
    "bet_wins": 2
   },
   "financials": {
-   "n": 6,
-   "brier_claude": 0.2908,
-   "brier_market": 0.1901,
-   "claude_minus_market": 0.1008,
-   "std_error": 0.1427,
-   "paper_bets": 6,
-   "paper_staked": 2.11,
-   "paper_pnl": 0.796,
-   "paper_roi": 0.377,
+   "n": 10,
+   "brier_claude": 0.2698,
+   "brier_market": 0.1533,
+   "claude_minus_market": 0.1165,
+   "std_error": 0.094,
+   "paper_bets": 9,
+   "paper_staked": 2.75,
+   "paper_pnl": 0.125,
+   "paper_roi": 0.045,
    "bet_wins": 3
   },
   "mentions": {
