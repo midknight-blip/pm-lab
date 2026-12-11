@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-10T22:55:05Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-11T03:43:24Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-10T10:24:15Z — 245 of 245 pairs priced
-- Scans in the last 24h: 1 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-11T03:43:21Z — 245 of 245 pairs priced
+- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-10T22:55:04Z — Kalshi 170600 markets, Polymarket 20508 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1014 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1015 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 339
-- Positive pairs still in play: **535** (confirmed same bet: 30, not yet checked: 448)
-- Scans with at least one positive pair: 1013
+- Positive pairs still in play: **542** (confirmed same bet: 30, not yet checked: 455)
+- Scans with at least one positive pair: 1014
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1014 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 49 run, 661 positive spreads seen; typical one lasted 886 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 69. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 59. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +3.9¢ per $1
   - polymarket: Next High Representative for Bosnia and Herzegovina in 2026? Antonio Z — 2 outcomes, +3.7¢ per $1
