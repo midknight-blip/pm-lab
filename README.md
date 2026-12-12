@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-11T20:10:42Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-12T04:28:10Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,7 +8,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-11T20:10:39Z — 244 of 244 pairs priced
-- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Scans in the last 24h: 1 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-11T15:15:25Z — Kalshi 154938 markets, Polymarket 21598 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
@@ -42,9 +42,9 @@ Running since 2026-10-14. 1016 scans so far. A pair counts as positive when buyi
 
 ## Forecast test
 
-- Forecasts made: 154, settled: 126, still open: 31
-- Accuracy score (lower is better): Claude 0.175, market 0.117 → so far the market is more accurate; gap +0.058 (± 0.015). Needs ~100 settled before this means much.
-- Paper bets (when Claude disagreed by 5+ points): 88 bets, $27.70 staked, result $-4.64 (-17%)
+- Forecasts made: 154, settled: 127, still open: 27
+- Accuracy score (lower is better): Claude 0.177, market 0.117 → so far the market is more accurate; gap +0.061 (± 0.016). Needs ~100 settled before this means much.
+- Paper bets (when Claude disagreed by 5+ points): 89 bets, $27.96 staked, result $-4.91 (-18%)
 
 ---
 How it works: `src/` has the code, `arb/` and `forecast/` hold the data. See `CHECKIN.md` for what the twice-weekly Claude check-in does.
