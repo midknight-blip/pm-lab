@@ -1,0 +1,25 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-12T09:39:03Z,kalshi,KXTIRANAMAYOR-27MAY09,Tirana mayoral election winner?,3,0.93,0.041,0.029,200.0,2027-06-09T15:00:00Z
+2026-12-12T09:39:03Z,kalshi,KXHOKKAIDOGOV-27APR11,Hokkaido gubernatorial election winner?,2,0.95,0.011,0.039,5.0,2027-05-11T15:00:00Z
+2026-12-12T09:39:03Z,kalshi,KXWICOURT-27,Wisconsin Supreme Court winner?,2,0.975,0.004,0.021,300.0,2027-04-08T14:00:00Z
+2026-12-12T09:39:03Z,kalshi,KXCRITICSHAIR-27,Critics Choice Awards: Best Hair and Makeup,7,0.92,0.052,0.028,0.28,2027-01-03T15:00:00Z
+2026-12-12T09:39:03Z,kalshi,KXCRITICSDRAMAACTR-27,Critics Choice Awards: Best Actress in a Drama Series,7,0.92,0.049,0.031,127.6,2027-01-03T15:00:00Z
+2026-12-12T09:39:03Z,kalshi,KXBBSINGLE-26DEC26BOS,"""Boston"" · Billboard Hot 100 rank (Dec 26, 2026)",11,0.94,0.048,0.012,1.0,2026-12-22T18:00:00Z
+2026-12-12T09:39:03Z,polymarket,0x7a7260719a33dd8a62d695274b93093b996416ed1aaa2b408ef31b5bea74be00,November Inflation Canada - Annual ≤2.9%,2,0.992,0.0001,0.0079,,2026-12-15T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x1a4ea613a85c3f5fe4fe58baa0d28977caf7c394ffa5aaf6d9b4b5ceaf0b9000,Next Gemini Carbon (4.1+) released on...? December 30,8,0.961,0.0057,0.0333,,2027-01-01T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x32e8f3d2051c645b06481134c13e5615a8250a27e5a6fd7438857c110be11500,BBC Sports Personality of the Year Winner 2026 Harry Kane,2,0.959,0.0089,0.0321,,2027-01-01T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x8d67b3364f01c86f7e12f72ade71915b26439fccca3c9907243dcdb73c1a7b00,2028 presidential odds leader on December 31? Marco Rubio,2,0.977,0.0006,0.0225,,2026-12-31T17:00:00Z
+2026-12-12T09:39:03Z,polymarket,0x64ea46ebb0943a0e2ae99485922b8a1fffea5e806212d4383e73712d50e93200,Democratic nomination odds leader on December 31? Jon Ossoff,2,0.966,0.0004,0.0336,,2026-12-31T17:00:00Z
+2026-12-12T09:39:03Z,polymarket,0x339a89111ad048709ef27ac9da11e70a28ceaae3a4f494e949c9d68be7c39a00,Bitcoin vs. Gold vs. S&P 500 in 2026 S&P 500,2,0.981,0.0013,0.0177,,2027-01-01T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x92fa5dc99566487b91775a40218e3462b16f4d35ae795fb2495c7613fd7bf000,How many different countries will Israel strike in 2026? 12,3,0.985,0.0,0.015,,2027-01-01T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x2d5dfeb5018b46ffaff0d92b788b436dd1f16717515dea2da8a8f1c865c0b900,Pro Football: 2026-27 Rushing Yards Leader (Team) Houston Texans,27,0.962,0.0293,0.0087,,2027-01-27T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xa31100f8d4bc8434b07cc7109f6e0ebaf4002e59a2737ae7ed6e77df36daf200,Fantasy Football: 2026-27 RB Points Leader Rachaad White,2,0.981,0.0113,0.0077,,2027-01-27T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xa6061c1aed18ed4e2bcaaa54ddb2fd148ea7ce4238c7a82101d75f3009197600,"Delta, Nigeria Governor Election Winner Oborevwori Sheriff Francis Orohwedor",6,0.97,0.0177,0.0123,,2027-02-07T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xea6e8f0c4147807600d4d63d75900ee4cf02971a6a39f8e8f763f56d76934000,"Grammys 2027: Best Rap Song Winner girl, get up. - Doechii feat. SZA",4,0.97,0.0072,0.0228,,2027-02-07T23:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x0d3c69efdeb945cb31ac591612ea76f1623d0ec5818bc4e702dad9829f853700,Grammys 2027: Best Latin Rock or Alternative Album Winner FREE SPIRITS - CA7RIEL & Paco Amoroso,4,0.959,0.007,0.034,,2027-02-07T23:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xcf57918fac46ce701ab0df5cfd5290d6fc61c3370b60e84043eb50e5726bc000,"Katsina, Nigeria Governor Election Winner Garba Yakubu Lado",2,0.95,0.0116,0.0384,,2027-02-07T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x1930b920ec05c77490d59b359c1b2c7b79f241fda5203fea2406a2af087d8b00,"Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze",3,0.956,0.0112,0.0328,,2027-02-07T04:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x84c55b1d35d51c75a3781b84a6db528f8a7fd59a7bfa841fc058c3b3b9dbb000,Bank of Korea Decision in February? No Change,5,0.987,0.0052,0.0078,,2027-02-25T23:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xafb2096913db5ef1afadba161fc4e99303df67bc8e0ca39746e213a494ed3b00,Next Senator in Klobuchar's Minnesota seat? Will Stancil,6,0.941,0.0249,0.0341,,2027-04-01T03:59:00Z
+2026-12-12T09:39:03Z,polymarket,0xa04f5a0c14f85423d29702c30fa5214cd81fb6c8bebd8c5441a245c56c749000,Bank of Russia Decision in April? No Change,5,0.958,0.0068,0.0352,,2027-04-30T23:59:00Z
+2026-12-12T09:39:03Z,polymarket,0x2f0c72cd89139c1a61a0b8655679e50cc7d10e850478394df729c68dc3c63a00,Serie A: 2027 Champion Lazio,20,0.938,0.0312,0.0308,,2027-05-30T23:59:00Z
