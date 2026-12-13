@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-12T10:32:24Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T02:21:11Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-12T10:32:21Z — 241 of 244 pairs priced
+- Last scan: 2026-12-13T02:21:09Z — 206 of 244 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-12T09:41:30Z — Kalshi 166414 markets, Polymarket 22874 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1017 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1018 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 339
 - Positive pairs still in play: **545** (confirmed same bet: 30, not yet checked: 458)
-- Scans with at least one positive pair: 1016
+- Scans with at least one positive pair: 1017
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -32,8 +32,8 @@ Running since 2026-10-14. 1017 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 50 run, 678 positive spreads seen; typical one lasted 878 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 73. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Fast-check sessions (every 15 sec): 51 run, 699 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
+- Same-site bundles in the last 3 days: 62. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +3.9¢ per $1
   - polymarket: Katsina, Nigeria Governor Election Winner Garba Yakubu Lado — 2 outcomes, +3.8¢ per $1
