@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T16:27:15Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T21:47:03Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-13T16:27:13Z — 233 of 244 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-13T04:34:53Z — Kalshi 160157 markets, Polymarket 22579 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-13T21:47:03Z — Kalshi 151078 markets, Polymarket 21580 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1019 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 51 run, 699 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 59. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 66. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+  - polymarket: Next Brazilian Minister of Defense? Rui Costa — 5 outcomes, +4.0¢ per $1
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
+  - kalshi: Broyles Award Winner — 51 outcomes, +3.9¢ per $1
   - polymarket: Katsina, Nigeria Governor Election Winner Garba Yakubu Lado — 2 outcomes, +3.8¢ per $1
   - polymarket: Next Senator in Klobuchar's Minnesota seat? Steve Simon — 6 outcomes, +3.7¢ per $1
-  - polymarket: Next High Representative for Bosnia and Herzegovina in 2026? Antonio Z — 2 outcomes, +3.7¢ per $1
-  - polymarket: Fantasy Football: 2026-27 K Points Leader Chris Boswell — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
