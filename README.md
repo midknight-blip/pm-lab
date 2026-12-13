@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T02:21:11Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T03:14:38Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -33,18 +33,18 @@ Running since 2026-10-14. 1018 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 51 run, 699 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 62. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 50. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
-  - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +3.9¢ per $1
   - polymarket: Katsina, Nigeria Governor Election Winner Garba Yakubu Lado — 2 outcomes, +3.8¢ per $1
   - polymarket: Next Senator in Klobuchar's Minnesota seat? Steve Simon — 6 outcomes, +3.7¢ per $1
   - polymarket: Next High Representative for Bosnia and Herzegovina in 2026? Antonio Z — 2 outcomes, +3.7¢ per $1
+  - polymarket: Fantasy Football: 2026-27 K Points Leader Chris Boswell — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
-- Forecasts made: 154, settled: 127, still open: 27
-- Accuracy score (lower is better): Claude 0.177, market 0.117 → so far the market is more accurate; gap +0.061 (± 0.016). Needs ~100 settled before this means much.
-- Paper bets (when Claude disagreed by 5+ points): 89 bets, $27.96 staked, result $-4.91 (-18%)
+- Forecasts made: 154, settled: 130, still open: 25
+- Accuracy score (lower is better): Claude 0.175, market 0.116 → so far the market is more accurate; gap +0.059 (± 0.015). Needs ~100 settled before this means much.
+- Paper bets (when Claude disagreed by 5+ points): 91 bets, $28.03 staked, result $-4.99 (-18%)
 
 ---
 How it works: `src/` has the code, `arb/` and `forecast/` hold the data. See `CHECKIN.md` for what the twice-weekly Claude check-in does.
