@@ -1,0 +1,20 @@
+ts,site,event,title,n_outcomes,cost,fees,net_edge,min_size,close
+2026-12-13T04:31:28Z,kalshi,KXTIRANAMAYOR-27MAY09,Tirana mayoral election winner?,3,0.93,0.041,0.029,200.0,2027-06-09T15:00:00Z
+2026-12-13T04:31:28Z,kalshi,KXWICOURT-27,Wisconsin Supreme Court winner?,2,0.975,0.004,0.021,300.0,2027-04-08T14:00:00Z
+2026-12-13T04:31:28Z,kalshi,KXCONCACAFNL-27A,CONCACAF Nations League A Champion,4,0.94,0.043,0.017,3.0,2027-04-01T14:00:00Z
+2026-12-13T04:31:28Z,kalshi,KXBBSINGLE-26DEC26STU,"""stupid song"" · Billboard Hot 100 rank (Dec 26, 2026)",11,0.91,0.055,0.035,91.55,2026-12-22T18:00:00Z
+2026-12-13T04:31:28Z,kalshi,KXNFLMOSTRECYDS-26DEC13HOUWAS,Houston vs Washington: Most Receiving Yards,10,0.92,0.062,0.018,7.0,2026-12-13T21:00:00Z
+2026-12-13T04:31:28Z,polymarket,0xfd3bc9afeadb5d521aa28cb21c3c2ba778eb569599283cc38f1ba7f78a46ad00,Best AI model on December 14? Other,2,0.991,0.0034,0.0056,,2026-12-15T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0xb03af4d5e77c3e183222088f183d720b149cd58f32499cb908dafea1f14a9100,How many Jensen Huang affairs will be reported by December 31? 4,3,0.983,0.0014,0.0157,,2027-01-01T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x1b7675c0829247fa1d818770fc0adf604a6e7863f530723f2188637d3f763d00,GPU rental prices (A100) end of December 2026? $0.75-$1.00,3,0.988,0.0,0.012,,2027-01-01T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x372f1051c77a9ae0b2e59ed455ac9fcf2e0b29251c7b6db124108f8589840d00,Which company has the best Text-to-Image AI end of December? OpenAI,2,0.989,0.0008,0.0102,,2027-01-01T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x92fa5dc99566487b91775a40218e3462b16f4d35ae795fb2495c7613fd7bf000,How many different countries will Israel strike in 2026? 12,4,0.985,0.0,0.015,,2027-01-01T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0xf03660bae6e2031c0d651cc96e7ff4d1028ebf55c28d1a3c282dabd0d9141200,"Enugu, Nigeria Governor Election Winner James Ene Nwannaji",4,0.957,0.0123,0.0307,,2027-02-07T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x3b648e24c1ac74246acb93ef5384fc189d177707a7109b9be27339ea41efec00,Grammys 2027: Best Reggae Album Winner Exile - Chronixx,5,0.984,0.0075,0.0085,,2027-02-07T23:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x8d9cae4423b581276dd33b77d777397c91cb3debcd1154a4f6fca5b19816e200,Grammys 2027: Best R&B Solo Performance Winner Out the Window - Kehlani,3,0.981,0.0066,0.0124,,2027-02-07T23:59:00Z
+2026-12-13T04:31:28Z,polymarket,0xcf57918fac46ce701ab0df5cfd5290d6fc61c3370b60e84043eb50e5726bc000,"Katsina, Nigeria Governor Election Winner Garba Yakubu Lado",2,0.95,0.0116,0.0384,,2027-02-07T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x1930b920ec05c77490d59b359c1b2c7b79f241fda5203fea2406a2af087d8b00,"Ebonyi, Nigeria Governor Election Winner Splendor Oko Eze",3,0.982,0.0099,0.0081,,2027-02-07T04:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x91708950dcdd7011344e5023e1b03d02ecf26a5da6528b553bc4a2f180440200,Grammys 2027: Record of the Year Winner Dracula - Tame Impala & JENNIE,5,0.975,0.0075,0.0175,,2027-02-07T23:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x84c55b1d35d51c75a3781b84a6db528f8a7fd59a7bfa841fc058c3b3b9dbb000,Bank of Korea Decision in February? 50+ bps increase,5,0.987,0.0052,0.0078,,2027-02-25T23:59:00Z
+2026-12-13T04:31:28Z,polymarket,0xafb2096913db5ef1afadba161fc4e99303df67bc8e0ca39746e213a494ed3b00,Next Senator in Klobuchar's Minnesota seat? Will Stancil,6,0.942,0.0249,0.0331,,2027-04-01T03:59:00Z
+2026-12-13T04:31:28Z,polymarket,0x2f0c72cd89139c1a61a0b8655679e50cc7d10e850478394df729c68dc3c63a00,Serie A: 2027 Champion Como,20,0.936,0.032,0.032,,2027-05-30T23:59:00Z

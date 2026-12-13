@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T03:14:38Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-13T04:34:54Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-13T02:21:09Z — 206 of 244 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-12T09:41:30Z — Kalshi 166414 markets, Polymarket 22874 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-13T04:34:53Z — Kalshi 160157 markets, Polymarket 22579 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1018 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 51 run, 699 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 50. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 59. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
   - polymarket: Katsina, Nigeria Governor Election Winner Garba Yakubu Lado — 2 outcomes, +3.8¢ per $1
   - polymarket: Next Senator in Klobuchar's Minnesota seat? Steve Simon — 6 outcomes, +3.7¢ per $1
