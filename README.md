@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-14T06:39:57Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-14T14:16:40Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,14 +9,14 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-14T06:39:54Z — 247 of 247 pairs priced
 - Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-13T21:47:03Z — Kalshi 151078 markets, Polymarket 21580 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-14T14:16:39Z — Kalshi 130209 markets, Polymarket 21600 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
 Running since 2026-10-14. 1020 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
-- Positive pairs ruled out as different bets after reading the rules: 339
-- Positive pairs still in play: **548** (confirmed same bet: 30, not yet checked: 461)
+- Positive pairs ruled out as different bets after reading the rules: 343
+- Positive pairs still in play: **544** (confirmed same bet: 30, not yet checked: 453)
 - Scans with at least one positive pair: 1019
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1020 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 51 run, 699 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 55. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 57. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Next Brazilian Minister of Defense? Rui Costa — 5 outcomes, +4.0¢ per $1
   - kalshi: Hokkaido gubernatorial election winner? — 2 outcomes, +3.9¢ per $1
   - kalshi: Broyles Award Winner — 51 outcomes, +3.9¢ per $1
