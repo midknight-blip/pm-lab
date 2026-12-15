@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-15",
+ "created": "2026-12-15T06:35:39Z",
+ "markets": [
+  {
+   "key": "kalshi:KXTRUMPADMINLEAVE-26DEC31-HLUT",
+   "question": "Who will leave their role in the Trump administration in 2026? \u2014 Howard Lutnick",
+   "rules": "If Howard Lutnick leaves as Secretary of Commerce after Issuance and before 2027 (ET), then the market resolves to Yes. Howard Lutnick must have an actual departure date by vacating the role within the time period. \n\nIf the person leaves the role due to death (i.e., if the person dies while holding the role), all contracts on the person may resolve to the last fair price as determined in the sole discretion of the Exchange. Temporary leaves of absence, suspensions, or recusals do not constitute leaving, resigning from, or retiring from the role unless the individual formally and permanently ceases to hold the position. If the person vacates the role and then re-occupies the role, the contract may settle on the initial vacation of the role.\n\nFor \"leave,\" cessation of holding the role qualifies, including resignation, retirement, removal, expiration of term without renewal, recall, or other means by which the individual no longer occupies the role\u2014this includes both voluntary early departure AND the natural expiration of a term.",
+   "close": "2027-01-01T15:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXLAUNCHES-27JAN-11",
+   "question": "Total space launches in December \u2014 Above 11",
+   "rules": "If all U.S.-licensed commercial operators combined have Above 11 launches in December 2026, then the market resolves to Yes. If the Source Agency records the date of liftoff in a different time zone, the Exchange will convert to Eastern Time for purposes of allocating the launch to the time period. Please see full rules for more details. ",
+   "close": "2027-01-08T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXDIESELW-26DEC21-T5.00",
+   "question": "Diesel prices this week \u2014 Above $5.00",
+   "rules": "If the Diesel Price on December 21, 2026 is above $5.00, then the market resolves to Yes. ",
+   "close": "2026-12-28T08:30:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXNFLTOTAL-26DEC17SFLAC-49",
+   "question": "San Francisco vs Los Angeles C: Total Points \u2014 Over 48.5 points",
+   "rules": "If San Francisco and Los Angeles C collectively score more than 48.5 points in the San Francisco vs Los Angeles C Pro Football game originally scheduled for Dec 17, 2026, then the market resolves to Yes. Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-18T04:15:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXBKFT-06JAN27-T108",
+   "question": "Burger King foot traffic growth in December 2026 \u2014 Above 108",
+   "rules": "If the Carbon Arc growth index for foot traffic for Burger King is above 108 index points at December 2026, the market resolves to Yes. This market uses the first Growth value Carbon Arc publishes for Burger King once December 2026 appears as a completed month in the Historical view of the specified Foot Traffic Prism, rounded to one decimal place. Carbon Arc expects the data for December 2026 to be complete by January 6, 2027. If publication is delayed, determination will wait for that value until the market expires. If reliable data is still unavailable at expiration, the contract\u2019s no-data rules apply.\n\nThe index measures year-over-year change in visits for Burger King. A value of 100 means visits matched the same month last year, 103 means 3% more visits, and 97 means 3% fewer. Carbon Arc calculates the index from its Foot Traffic data. Source: https://www.carbonarc.ai/prisms?prism=adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c&entity=Burger%20King\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the underlying company. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-06T15:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXRT-JUM-70",
+   "question": "Jumanji: Open World \u00b7 Rotten Tomatoes score \u2014 Above 70",
+   "rules": "If Jumanji: Open World has a Tomatometer score of above 70 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes. The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+   "close": "2026-12-28T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXRAINDENM-26DEC-1",
+   "question": "Rain in Denver in Dec 2026? \u2014 Above 1 inch",
+   "rules": "If the total precipitation at CLIDEN in Denver in Dec 2026 is strictly greater than 1 inches, then the market resolves to Yes. The monthly precipitation total in the first National Weather Service Daily Climate Report containing all calendar days of the month determines this market, subject to the material-error and revised-data provisions in the contract terms. Eligible markets may resolve Yes early if the latest NWS Daily Climate Report shows that month-to-date rainfall meets the market\u2019s threshold.",
+   "close": "2027-01-02T04:59:59Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "kalshi:KXBTCD-26DEC1817-T41999.99",
+   "question": "BTC price on Dec 18, 2026 at 5pm EST? \u2014 $42,000 or above",
+   "rules": "If the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 5 PM EST is above 41999.99 at 5 PM EST on Dec 18, 2026, then the market resolves to Yes. Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+   "close": "2026-12-18T22:05:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "kalshi:KXGOLDDIRY-26DEC31H1700-T3500",
+   "question": "Gold price at year end? \u2014 3,500 or above",
+   "rules": "If the close price of the 1-minute candlestick for Gold on December 31, 2026 at 05:00 PM EST is above 3500 USD/t.oz, then the market resolves to Yes. ",
+   "close": "2026-12-31T22:00:00Z",
+   "category": "commodities"
+  },
+  {
+   "key": "poly:7302122",
+   "question": "Will Elon Musk post 1400+ tweets in December 2026?",
+   "rules": "This market will resolve according to the number of times Elon Musk (@elonmusk), posts on X during the month of December 2026.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies on the main feed such as https://x.com/elonmusk/status/1786073478711353576 will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nCommunity reposts which are not counted by the tracker not count toward the total.\n\nThe resolution source for this market is the 'Post Counter' figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, X itself may be used as a secondary resolution source.",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "culture"
+  }
+ ]
+}
