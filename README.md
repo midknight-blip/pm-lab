@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-15T22:42:22Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-16T05:11:59Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,7 +8,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-15T22:42:20Z — 238 of 241 pairs priced
-- Scans in the last 24h: 2 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Scans in the last 24h: 1 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-15T14:01:24Z — Kalshi 124011 markets, Polymarket 21720 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
@@ -33,18 +33,18 @@ Running since 2026-10-14. 1022 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 53 run, 718 positive spreads seen; typical one lasted 930 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 38. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 28. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Next Brazilian Minister of Defense? Rui Costa — 5 outcomes, +4.0¢ per $1
   - kalshi: Broyles Award Winner — 51 outcomes, +3.9¢ per $1
-  - polymarket: Katsina, Nigeria Governor Election Winner Garba Yakubu Lado — 2 outcomes, +3.8¢ per $1
   - kalshi: CONCACAF Nations League A Champion — 4 outcomes, +3.7¢ per $1
   - polymarket: Tlaxcala Governor Election Winner Alfonso Sánchez García — 15 outcomes, +3.6¢ per $1
+  - polymarket: 2028 presidential odds leader on December 31? Jon Ossoff — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
-- Forecasts made: 160, settled: 135, still open: 26
-- Accuracy score (lower is better): Claude 0.178, market 0.115 → so far the market is more accurate; gap +0.064 (± 0.015). Needs ~100 settled before this means much.
-- Paper bets (when Claude disagreed by 5+ points): 95 bets, $28.87 staked, result $-5.87 (-20%)
+- Forecasts made: 160, settled: 136, still open: 25
+- Accuracy score (lower is better): Claude 0.182, market 0.114 → so far the market is more accurate; gap +0.069 (± 0.016). Needs ~100 settled before this means much.
+- Paper bets (when Claude disagreed by 5+ points): 96 bets, $28.92 staked, result $-5.92 (-20%)
 
 ---
 How it works: `src/` has the code, `arb/` and `forecast/` hold the data. See `CHECKIN.md` for what the twice-weekly Claude check-in does.
