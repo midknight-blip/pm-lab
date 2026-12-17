@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T05:59:54Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T07:37:00Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-17T01:18:02Z — 240 of 241 pairs priced
-- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-17T07:36:57Z — 242 of 242 pairs priced
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-17T05:59:53Z — Kalshi 139824 markets, Polymarket 20754 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1025 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1026 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 343
-- Positive pairs still in play: **557** (confirmed same bet: 30, not yet checked: 466)
-- Scans with at least one positive pair: 1024
+- Positive pairs still in play: **560** (confirmed same bet: 30, not yet checked: 469)
+- Scans with at least one positive pair: 1025
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Running since 2026-10-14. 1025 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 54 run, 724 positive spreads seen; typical one lasted 998 sec, longest 120.0 min
+- Fast-check sessions (every 15 sec): 55 run, 733 positive spreads seen; typical one lasted 1170 sec, longest 120.0 min
 - Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (A100) end of December 2026? $1.00-$1.25 — 2 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
