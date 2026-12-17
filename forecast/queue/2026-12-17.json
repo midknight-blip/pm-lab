@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-17",
+ "created": "2026-12-17T15:49:33Z",
+ "markets": [
+  {
+   "key": "kalshi:KXLLM1-26DEC31-GOOG",
+   "question": "Best AI at the end of 2026? (Arena AI) \u2014 Gemini",
+   "rules": "If Google has the top-ranked LLM on Dec 31, 2026, then the market resolves to Yes. If two models are tied under Rank (UB), then the model with the highest Arena Score will win. If two models are still tied after that, then the model with the most votes will win. If two models are still tied after that, the model that was released earlier will win.  Important information: When checking the source for this market, check the 'Remove Style Control' toggle.",
+   "close": "2026-12-31T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXDCMORATORIUMLAW-27JAN01",
+   "question": "Will any state enact a data center moratorium law? \u2014 Before Jan 1, 2027",
+   "rules": "If legislation that temporarily or indefinitely prohibits, suspends, or pauses the approval, permitting, construction, connection to the electrical grid or other utility infrastructure, or operation of new data centers, or a defined category of new data centers, within the enacting state has become law in any U.S. state before Jan 1, 2027 (ET), then the market resolves to Yes. Enactment requires completion of all constitutional and legal requirements for the legislation to become binding law.\n\nStandard legislation requiring executive approval: final passage by all required legislative bodies, executive signature OR becoming law despite executive inaction OR successful veto override, and satisfaction of any waiting periods required for final enactment (a law counts once enacted, even if it takes effect on or after the deadline)\nLegislation not requiring executive approval: final passage and completion of any waiting periods required for final enactment\n\nThe following do NOT constitute enactment:\n\nLegislative passage without completed executive action\nPassage by only some required bodies\nProvisional passage\nProcedural passage without legal effect, unless otherwise specified (such as ",
+   "close": "2027-01-01T15:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXNFLGAME-26DEC19SEAPHI-PHI",
+   "question": "Seattle vs Philadelphia \u2014 Philadelphia",
+   "rules": "If Philadelphia wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes. The following market refers to the team who wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-20T01:00:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXALBUMEQUIV-ETE26DEC17-20K",
+   "question": "the eternal sunshine tour live: First Week Album Equivalent Units \u2014 Above 20K",
+   "rules": "If the eternal sunshine tour live by Ariana Grande has above 20K Album Equivalent Units during the December 11, 2026 - December 17, 2026, tracking week, then the market resolves to Yes. IMPORTANT INFORMATION: This event pertains to the U.S. and will resolve based on the value reported by Luminate\u2019s API as of 10:00 AM ET on the Sunday immediately following the December 11, 2026 - December 17, 2026 tracking week.\n\nLuminate Data, LLC is a neutral provider of market metrics which does not endorse, verify or participate in any way in the outcomes of any prediction market.\n\n",
+   "close": "2026-12-20T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXCPIYOY-26DEC-T3.4",
+   "question": "CPI YoY in December \u2014 Above 3.4%",
+   "rules": "If the Consumer Price Index (CPI) increases by more than 3.4% in the twelve months ending December 2026 (as represented by the one-decimal place value reported by the Bureau of Labor Statistics), then the market resolves to Yes. In the case of a delay in data caused by a federal government shutdown impacting the reliability of the Source Agency, the market\u2019s latest Expiration Date will be extended to the sooner of the release of the Underlying or six months after the end of the government shutdown",
+   "close": "2027-01-13T15:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXINXY-26DEC31H1600-B7100",
+   "question": "S&P close price end of 2026? \u2014 7,000 to 7,199.99",
+   "rules": "If the S&P 500 index value on Dec 31, 2026 at 4pm EST is between 7000-7199.99, then the market resolves to Yes. The market will close on December 31, 2026. The market will expire at the sooner of the first release of the data, or one week after December 31, 2026.\n\nPursuant to the Kalshi Rulebook, the Exchange has modified the Source Agency and Underlying for indices markets. See the rules for more information.",
+   "close": "2026-12-31T21:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXRAINCHRISTMAS-25DEC26-APC",
+   "question": "Where will it rain on Christmas? \u2014 Napa",
+   "rules": "If the total precipitation at Napa (KAPC) in Napa on December 25, 2026 is strictly greater than 0 inches, then the market resolves to Yes. Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is reported by the Weather Company.\n\nReading weather data\nData for Napa (KAPC) can be found at https://weather.com/kalshi.\n\u201cTrace\u201d amounts (T) and missing daily precipitation values are counted as 0 inches. \n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with The Weather Company. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-26T15:00:00Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "poly:7494893",
+   "question": "Will Bitcoin dip to $40,000 in December?",
+   "rules": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:5178445",
+   "question": "Will \"Dune: Part Three\" score at least 80 on the Rotten Tomatoes Tomatometer?",
+   "rules": "This market will resolve to \"Yes\" if the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Dune: Part Three is at least equal to the specified number at 10:00 AM ET on the Monday following the movie's wide theatrical release. Otherwise, this market will resolve to \"No\".\n\nIf, for any reason, the resolution data is unavailable at this market's specified check time, the resolution source will be checked until the relevant data is available. This market will resolve to \"No\" if no data is available by the Friday of that same week, 11:59 PM ET, or the movie does not release by December 31, 2027.",
+   "close": "2026-12-21T23:59:00Z",
+   "category": "culture"
+  },
+  {
+   "key": "poly:7277637",
+   "question": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
+   "rules": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\".\n\nThe average Ornn B200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered finalized once the following day's settled value is published. Revisions made after a value has been finalized will not be considered.\n\nThe resolution source for this market is Ornn (data.ornn.com), specifically the Ornn Compute Price Index for the B200 (OCPI-B200), currently displayed at https://data.ornn.com/markets/b200.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the expected original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "other"
+  }
+ ]
+}
