@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T07:37:00Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T13:14:38Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,15 +8,15 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-17T07:36:57Z — 242 of 242 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-17T05:59:53Z — Kalshi 139824 markets, Polymarket 20754 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-17T13:14:37Z — Kalshi 142993 markets, Polymarket 20766 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
 Running since 2026-10-14. 1026 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
-- Positive pairs ruled out as different bets after reading the rules: 343
-- Positive pairs still in play: **560** (confirmed same bet: 30, not yet checked: 469)
+- Positive pairs ruled out as different bets after reading the rules: 347
+- Positive pairs still in play: **556** (confirmed same bet: 30, not yet checked: 461)
 - Scans with at least one positive pair: 1025
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1026 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 55 run, 733 positive spreads seen; typical one lasted 1170 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 49. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (A100) end of December 2026? $1.00-$1.25 — 2 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
+  - polymarket: How many votes will Hakeem Jeffries get on first ballot? 255-259 — 2 outcomes, +4.0¢ per $1
   - polymarket: How many different countries will Israel strike in 2026? 4 — 3 outcomes, +3.7¢ per $1
   - polymarket: 2027 Wisconsin Supreme Court Election Winner Pedro Colón — 2 outcomes, +3.7¢ per $1
-  - kalshi: Wisconsin Supreme Court winner? — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
