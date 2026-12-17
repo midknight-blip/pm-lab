@@ -2458,5 +2458,45 @@
   "status": "different",
   "note": "Kalshi = cut MORE than 25bp, Polymarket = cut of exactly 25bp",
   "checked": "2026-12-14"
+ },
+ "KXPRESRUN-27JAN01-MRUB|3347380": {
+  "status": "different",
+  "note": "Kalshi: announce before Jan 1 2027; Polymarket: announce by Dec 31 2027 - different deadline",
+  "checked": "2026-12-17"
+ },
+ "KXPRESRUN-27JAN01-RPAU|3347404": {
+  "status": "different",
+  "note": "Kalshi: announce before Jan 1 2027; Polymarket: announce by Dec 31 2027 - different deadline",
+  "checked": "2026-12-17"
+ },
+ "KXPRESRUN-27JAN01-CCHR|6880423": {
+  "status": "different",
+  "note": "Kalshi: announce before Jan 1 2027; Polymarket: announce by Dec 31 2027 - different deadline",
+  "checked": "2026-12-17"
+ },
+ "KXPRESRUN-27JAN01-JSHA|3347342": {
+  "status": "different",
+  "note": "same KXPRESRUN series as Rubio/Paul/Christie (Kalshi 2026 deadline vs Poly 2027); pair dropped from matched list",
+  "checked": "2026-12-17"
+ },
+ "KXCBDECISIONCANADA-27JAN27-H25P|6404209": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not available",
+  "checked": "2026-12-17"
+ },
+ "KXCBDECISIONKOREA-27JAN13-H25P|6656345": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not available",
+  "checked": "2026-12-17"
+ },
+ "KXCBDISRAEL-27JAN04-C25P|6403132": {
+  "status": "unsure",
+  "note": "pair dropped from matched list; rules not available",
+  "checked": "2026-12-17"
+ },
+ "KXGOOGLGUIDCAPEXA-FY27-T375B|7592065": {
+  "status": "unsure",
+  "note": "Kalshi any guidance Jan-Mar 2027; Poly only Q4 earnings materials, range read at midpoint; Kalshi range handling unknown",
+  "checked": "2026-12-17"
  }
 }
