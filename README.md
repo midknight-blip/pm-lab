@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T01:18:05Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-17T05:59:54Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-17T01:18:02Z — 240 of 241 pairs priced
 - Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-16T21:09:48Z — Kalshi 147335 markets, Polymarket 20674 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-17T05:59:53Z — Kalshi 139824 markets, Polymarket 20754 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1025 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 54 run, 724 positive spreads seen; typical one lasted 998 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 41. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (A100) end of December 2026? $1.00-$1.25 — 2 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
+  - polymarket: How many different countries will Israel strike in 2026? 4 — 3 outcomes, +3.7¢ per $1
   - polymarket: 2027 Wisconsin Supreme Court Election Winner Pedro Colón — 2 outcomes, +3.7¢ per $1
   - kalshi: Wisconsin Supreme Court winner? — 2 outcomes, +3.6¢ per $1
-  - polymarket: Tlaxcala Governor Election Winner Alfonso Sánchez García — 15 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
