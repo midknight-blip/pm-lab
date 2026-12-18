@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-18T02:00:39Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-18T05:31:58Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-18T02:00:36Z — 237 of 237 pairs priced
 - Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-17T22:10:57Z — Kalshi 159027 markets, Polymarket 21217 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-18T05:31:57Z — Kalshi 166531 markets, Polymarket 21827 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1030 scans so far. A pair counts as positive when buyi
 | KXAFCCLSCORE-26NOV03NUJSHP-NUJ0SHP1 /  | unsure | +87.4¢ | +42.8¢ | 8 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 55 run, 733 positive spreads seen; typical one lasted 1170 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 53. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (A100) end of December 2026? $1.00-$1.25 — 2 outcomes, +4.0¢ per $1
   - polymarket: Grammys 2027: Best Progressive R&B Album Winner PHOLKS - Leon Thomas — 3 outcomes, +4.0¢ per $1
   - polymarket: How many votes will Hakeem Jeffries get on first ballot? 255-259 — 2 outcomes, +4.0¢ per $1
+  - polymarket: Bank of Israel Decision in January? 25 bps decrease — 2 outcomes, +3.8¢ per $1
   - polymarket: How many different countries will Israel strike in 2026? 4 — 3 outcomes, +3.7¢ per $1
-  - polymarket: 2027 Wisconsin Supreme Court Election Winner Pedro Colón — 2 outcomes, +3.7¢ per $1
 
 ## Forecast test
 
