@@ -2498,5 +2498,45 @@
   "status": "unsure",
   "note": "Kalshi any guidance Jan-Mar 2027; Poly only Q4 earnings materials, range read at midpoint; Kalshi range handling unknown",
   "checked": "2026-12-17"
+ },
+ "KXEFLCHAMPIONSHIPGAME-26DEC19BRCCAR-BRC|7834496": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available. 98.8c on a game already played looks like stale/settled prices.",
+  "checked": "2026-12-21"
+ },
+ "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-TIE|7803061": {
+  "status": "unsure",
+  "note": "Same game, both 90 min + stoppage. But Poly resolves Yes on cancellation/abandonment; Kalshi cancellation handling not shown. 70c edge on a played game = stale prices.",
+  "checked": "2026-12-21"
+ },
+ "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-FCB|7803060": {
+  "status": "same",
+  "note": "Same game, Basel win in regulation on both; cancellation both look like No/void. 54c edge after the game = stale price, not real.",
+  "checked": "2026-12-21"
+ },
+ "KXISRPLGAME-26DEC19HTAHAI-HTA|7767073": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-21"
+ },
+ "KXISRPLGAME-26DEC21MAHMTA-MAH|7821207": {
+  "status": "different",
+  "note": "Kalshi = Maccabi Haifa wins; Poly = Maccabi Tel Aviv wins. Opposite teams, a draw makes both lose.",
+  "checked": "2026-12-21"
+ },
+ "KXPRESRUN-27JAN01-TCAR|3347400": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-21"
+ },
+ "KXISRPLGAME-26DEC18HJRPET-HJR|7742361": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-21"
+ },
+ "KXSWISSLEAGUEGAME-26DEC19FCBFCZ-FCZ|7803062": {
+  "status": "same",
+  "note": "Same game, Zurich win in regulation on both. 15c edge on a played game = stale price.",
+  "checked": "2026-12-21"
  }
 }
