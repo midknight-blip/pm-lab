@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-21",
+ "created": "2026-12-21T18:55:48Z",
+ "markets": [
+  {
+   "key": "kalshi:KXCLAUDE-MYTH-28JAN01",
+   "question": "When will Anthropic release Mythos? \u2014 Before 2028",
+   "rules": "If Anthropic releases a model called Mythos before Jan 1, 2028, then the market resolves to Yes. Release must be to the public, outside of a closed beta, though limiting it to a high-cost subscription tier is acceptable.",
+   "close": "2027-01-01T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXCHIPREVIEWLAW-26NOV-27JAN01",
+   "question": "Will congressional chip export license review become law? \u2014 Before Jan 1, 2027",
+   "rules": "If legislation requiring advance congressional review of advanced AI chip export licenses has become law after Issuance and before Jan 1, 2027 (ET), then the market resolves to Yes. Advanced AI chips are items covered by the U.S. advanced-computing export controls, such as ECCN 3A090 and 4A090 and their .z and successor classifications. A chip export license is a U.S. license to export, reexport or transfer in-country advanced AI chips.\n\nAdvance congressional review means that, before approving a chip export license, the executive branch must notify or certify to Congress or its committees, identifying the proposed license or licenses, and may not approve a license until a stated period after the notice identifying it has passed. A waiting period that applies to covered approvals qualifies even if the law allows individual approvals to be waived.\n\nThe provision may be part of a broader law, such as the National Defense Authorization Act, and a later effective date does not delay qualification.\n\nLaws that only require a study or report, require notice to Congress only after a license is approved, or only ban or restrict exports with no advance notice and waiting period do NOT qualif",
+   "close": "2027-01-01T15:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXEDMHOME-27JAN05-T440",
+   "question": "Edmonton home price below C$440K in 2026? \u2014 Below C$440,000",
+   "rules": "If the average selling price across all residential property types in the Greater Edmonton Area in 2026 is below C$440,000 in any REALTORS\u00ae Association of Edmonton monthly market statistics release covering Issuance through December 2026, then the market resolves to Yes. The Underlying is the average selling price across all residential property types in the Greater Edmonton Area, as reported by the REALTORS\u00ae Association of Edmonton or CREA Statistics. The market will not use MLS\u00ae Home Price Index benchmark price, median sale price, detached-home average price, condominium price, apartment price, City of Edmonton-only price, annual average price, or any other housing price measure.\n\nThe market will resolve based on the first published figure for the relevant monthly report. Later revisions, corrections, or restatements will not affect resolution.",
+   "close": "2027-01-12T15:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXDPZFT-06JAN27-T106",
+   "question": "Domino's foot traffic growth in December 2026 \u2014 Above 106",
+   "rules": "If the Carbon Arc growth index for foot traffic for Domino's is above 106 index points at December 2026, the market resolves to Yes. This market uses the first Growth value Carbon Arc publishes for Domino's once December 2026 appears as a completed month in the Historical view of the specified Foot Traffic Prism, rounded to one decimal place. Carbon Arc expects the data for December 2026 to be complete by January 6, 2027. If publication is delayed, determination will wait for that value until the market expires. If reliable data is still unavailable at expiration, the contract\u2019s no-data rules apply.\n\nThe index measures year-over-year change in visits for Domino's. A value of 100 means visits matched the same month last year, 103 means 3% more visits, and 97 means 3% fewer. Carbon Arc calculates the index from its Foot Traffic data. Source: https://www.carbonarc.ai/prisms?prism=adc0fbe1-019a-4aad-9ca6-7a6bdce40c0c&entity=Domino%27s%20Pizza\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the underlying company. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-06T15:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXRT-MRI-75",
+   "question": "Mr. Irrelevant \u00b7 Rotten Tomatoes score \u2014 Above 75",
+   "rules": "If Mr. Irrelevant has a Tomatometer score of above 75 on Dec 28, 2026 at 10:00 AM ET, then the market resolves to Yes. The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+   "close": "2026-12-28T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXNFLGAME-26DEC27CARPIT-CAR",
+   "question": "Carolina vs Pittsburgh \u2014 Carolina",
+   "rules": "If Carolina wins the Carolina vs Pittsburgh Pro Football game originally scheduled for Dec 27, 2026, then the market resolves to Yes. The following market refers to the team who wins the Carolina vs Pittsburgh Pro Football game originally scheduled for Dec 27, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-27T21:00:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXSNOWCHRISTMAS-25DEC26-DSM",
+   "question": "Where will it snow on Christmas? \u2014 Des Moines",
+   "rules": "If the total new snowfall in Des Moines (KDSM) on December 25, 2026 is strictly greater than 0 inches, including a reported trace, then the market resolves to Yes. Counts new snowfall during Christmas Day at the specified station, using the station's local reporting day. Snow already on the ground does not count. A reported T (trace) counts as above 0 inches and resolves Yes. ",
+   "close": "2026-12-26T15:00:00Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "poly:7957378",
+   "question": "Will Bitcoin dip to $42,000 December 21-27?",
+   "rules": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) during the date range specified in the title (from 12:00 AM ET on the first date to 11:59 PM ET on the last) has a final \"Low\" price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+   "close": "2026-12-28T05:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "kalshi:KXGOLDMON-26DEC3117-T3606.99",
+   "question": "Gold price on Dec 31, 2026 at 5:00 PM EST? \u2014 Above $3606.99",
+   "rules": "If the close price of the 1-minute candlestick for gold on December 31, 2026 at 5:00 PM EST is above 3606.99 USD/t.oz, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market.",
+   "close": "2026-12-31T22:00:00Z",
+   "category": "commodities"
+  },
+  {
+   "key": "poly:7488575",
+   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "rules": "This market will resolve to \u201cNo\u201d if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to \u201cYes.\u201d\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying mil",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "other"
+  }
+ ]
+}
