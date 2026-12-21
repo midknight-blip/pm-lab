@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-21T02:04:32Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-21T05:47:30Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-21T02:04:29Z — 240 of 240 pairs priced
-- Scans in the last 24h: 6 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-20T21:42:15Z — Kalshi 159326 markets, Polymarket 21637 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-21T05:47:29Z — Kalshi 127962 markets, Polymarket 21962 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1046 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 57 run, 779 positive spreads seen; typical one lasted 870 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 67. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 66. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: GPU rental prices (RTX 6000) end of December 2026? $1.25-$1.50 — 2 outcomes, +4.0¢ per $1
+  - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +4.0¢ per $1
   - polymarket: Oscars 2027: Best Documentary Short Film Winner Water Cooler — 6 outcomes, +4.0¢ per $1
   - polymarket: Republican nomination odds runner-up on December 31? Marco Rubio — 2 outcomes, +3.9¢ per $1
   - polymarket: How many different countries will Israel strike in 2026? 15+ — 3 outcomes, +3.8¢ per $1
-  - polymarket: U.S. tariff rate on China on December 31, 2026? 25–35% — 2 outcomes, +3.8¢ per $1
 
 ## Forecast test
 
