@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-20T16:17:34Z",
- "forecasts_made": 170,
+ "updated": "2026-12-21T20:25:03Z",
+ "forecasts_made": 177,
  "awaiting_price": 0,
- "pending": 28,
+ "pending": 34,
  "void": 0,
  "all": {
-  "n": 143,
-  "brier_claude": 0.1805,
-  "brier_market": 0.1113,
-  "claude_minus_market": 0.0692,
-  "std_error": 0.015,
-  "paper_bets": 102,
-  "paper_staked": 30.31,
-  "paper_pnl": -7.369,
-  "paper_roi": -0.243,
-  "bet_wins": 24
+  "n": 145,
+  "brier_claude": 0.1825,
+  "brier_market": 0.1161,
+  "claude_minus_market": 0.0664,
+  "std_error": 0.0149,
+  "paper_bets": 104,
+  "paper_staked": 31.07,
+  "paper_pnl": -6.154,
+  "paper_roi": -0.198,
+  "bet_wins": 26
  },
  "disagree_10pts_plus": {
-  "n": 80,
-  "brier_claude": 0.2251,
-  "brier_market": 0.1076,
-  "claude_minus_market": 0.1174,
-  "std_error": 0.0252,
-  "paper_bets": 77,
-  "paper_staked": 22.82,
-  "paper_pnl": -6.649,
-  "paper_roi": -0.291,
-  "bet_wins": 17
+  "n": 81,
+  "brier_claude": 0.2293,
+  "brier_market": 0.1161,
+  "claude_minus_market": 0.1132,
+  "std_error": 0.0253,
+  "paper_bets": 78,
+  "paper_staked": 22.94,
+  "paper_pnl": -5.777,
+  "paper_roi": -0.252,
+  "bet_wins": 18
  },
  "by_category": {
   "climate and weather": {
@@ -102,16 +102,16 @@
    "bet_wins": 0
   },
   "entertainment": {
-   "n": 13,
-   "brier_claude": 0.2068,
-   "brier_market": 0.1045,
-   "claude_minus_market": 0.1024,
-   "std_error": 0.0475,
-   "paper_bets": 10,
-   "paper_staked": 3.17,
-   "paper_pnl": -0.289,
-   "paper_roi": -0.091,
-   "bet_wins": 3
+   "n": 15,
+   "brier_claude": 0.2228,
+   "brier_market": 0.1525,
+   "claude_minus_market": 0.0703,
+   "std_error": 0.0472,
+   "paper_bets": 12,
+   "paper_staked": 3.93,
+   "paper_pnl": 0.926,
+   "paper_roi": 0.236,
+   "bet_wins": 5
   },
   "finance": {
    "n": 4,
