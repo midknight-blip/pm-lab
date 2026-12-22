@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-22T20:58:28Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-22T23:14:15Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2026-12-22T20:58:25Z — 242 of 242 pairs priced
 - Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-22T14:10:32Z — Kalshi 132657 markets, Polymarket 21585 yes/no markets, 250 matched pairs
+- Last market list refresh: 2026-12-22T23:14:15Z — Kalshi 136107 markets, Polymarket 20910 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1052 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 59 run, 814 positive spreads seen; typical one lasted 818 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 56. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 54. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +4.0¢ per $1
   - polymarket: U.S. tariff rate on China on December 31, 2026? 25–35% — 2 outcomes, +3.8¢ per $1
   - polymarket: Next Gemini Carbon (4.1+) released on...? December 29 — 2 outcomes, +3.7¢ per $1
+  - polymarket: Pro Football: 2026-27 Passing Touchdowns Leader Kirk Cousins — 21 outcomes, +3.7¢ per $1
   - kalshi: Wisconsin Supreme Court winner? — 2 outcomes, +3.6¢ per $1
-  - polymarket: Kentucky Governor Democratic Primary Winner (2027) Jacqueline Coleman — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
