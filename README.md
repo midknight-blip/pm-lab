@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-22T15:18:59Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-22T18:13:49Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1051 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 59 run, 814 positive spreads seen; typical one lasted 818 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 60. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 56. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +4.0¢ per $1
   - polymarket: U.S. tariff rate on China on December 31, 2026? 25–35% — 2 outcomes, +3.8¢ per $1
   - polymarket: Next Gemini Carbon (4.1+) released on...? December 29 — 2 outcomes, +3.7¢ per $1
@@ -42,7 +42,7 @@ Running since 2026-10-14. 1051 scans so far. A pair counts as positive when buyi
 
 ## Forecast test
 
-- Forecasts made: 177, settled: 145, still open: 34
+- Forecasts made: 177, settled: 145, still open: 32
 - Accuracy score (lower is better): Claude 0.182, market 0.116 → so far the market is more accurate; gap +0.066 (± 0.015). Needs ~100 settled before this means much.
 - Paper bets (when Claude disagreed by 5+ points): 104 bets, $31.07 staked, result $-6.15 (-20%)
 
