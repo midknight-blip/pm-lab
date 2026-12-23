@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-23T07:19:01Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-23T13:56:23Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-23T07:18:58Z — 241 of 241 pairs priced
-- Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-23T06:08:33Z — Kalshi 136728 markets, Polymarket 20621 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-23T13:56:22Z — Kalshi 143236 markets, Polymarket 20607 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1054 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 59 run, 814 positive spreads seen; typical one lasted 818 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 51. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 49. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +4.0¢ per $1
-  - polymarket: U.S. tariff rate on China on December 31, 2026? 25–35% — 2 outcomes, +3.8¢ per $1
   - polymarket: Third-best AI Agent Lab end of December? Google — 3 outcomes, +3.8¢ per $1
   - polymarket: Next Gemini Carbon (4.1+) released on...? December 29 — 2 outcomes, +3.7¢ per $1
   - polymarket: Pro Football: 2026-27 Passing Touchdowns Leader Kirk Cousins — 21 outcomes, +3.7¢ per $1
+  - kalshi: Wisconsin Supreme Court winner? — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
