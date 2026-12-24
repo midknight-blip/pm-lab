@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-24",
+ "created": "2026-12-24T16:28:50Z",
+ "markets": [
+  {
+   "key": "kalshi:KXNFLGAME-26DEC27JACDAL-JAC",
+   "question": "Jacksonville vs Dallas \u2014 Jacksonville",
+   "rules": "If Jacksonville wins the Jacksonville vs Dallas Pro Football game originally scheduled for Dec 27, 2026, then the market resolves to Yes. The following market refers to the team who wins the Jacksonville vs Dallas Pro Football game originally scheduled for Dec 27, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-28T04:20:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXFISAEXTEND-26JUN-27",
+   "question": "When will FISA be reauthorized again? \u2014 Before Jan 1, 2027",
+   "rules": "If legislation that reauthorizes FISA Section 702 authority has become law after Issuance and before Jan 1, 2027 (ET), then the market resolves to Yes.  ",
+   "close": "2027-01-01T15:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXGOOGSHARE-26DEC28-11.6",
+   "question": "Google market share this week (OpenRouter) \u2014 Above 11.6%",
+   "rules": "If the share of text requests on OpenRouter attributed to Google is above 11.6% during the week of Dec 21, 2026, then the market resolves to Yes. This event will resolve based on the updated share of text requests attributed to Google in OpenRouter\u2019s Market Share chart (week of Dec 21, 2026). Use the percentage displayed to one decimal place on the Text tab in Percentage view with default settings. The reading is taken at the first 10 AM ET after the week ends when OpenRouter reports usage through Sunday.\n\nIf the model author is not separately identified, including in \u201cOthers,\u201d its share is at most the lowest named share. If every share at or below that level gives the same outcome, that outcome applies. Otherwise, Kalshi settles the market at the last fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with OpenRouter. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2026-12-28T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "kalshi:KXSODAARRAY-10JAN27-T98",
+   "question": "Carbon Arc Soda Brands Array level in December 2026 \u2014 Above 98",
+   "rules": "If the value of the Carbon Arc Soda Brands Array is above 98 index points at the December 2026 close, the market resolves to Yes. This market uses the completed-month value Carbon Arc publishes for the Soda Brands Array for December 2026 as of 11:59 p.m. ET on the tenth calendar day after month-end, rounded to one decimal place. Carbon Arc expects December POS data to be complete on January 3, 2027. If publication is delayed, the contract\u2019s month-to-date fallback applies where specified. If no qualifying value is available at the cutoff, the contract\u2019s no-data rules apply.\n\nThe index measures year-over-year change, where 100 means point-of-sale spend was equal to the same month last year on average across the Soda Brands Array\u2019s equally weighted members. Values above 100 indicate growth and values below 100 indicate decline: for example, 103 = 3% more spend than year prior, 97 = 3% decline from year prior. The index is measured by Carbon Arc\u2019s point-of-sale receipt panel using in-store and online purchases captured via receipt-scanning and rewards apps, matched to the same period of the prior year. The panel updates daily as new data arrives.\n\nKalshi is not affiliated, associated, ",
+   "close": "2027-01-11T04:59:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXGTA6UNITS-01JAN27-T39000000",
+   "question": "GTA VI \u00b7 Reported units sold before 2027 \u2014 At least 39 million",
+   "rules": "If Take-Two Interactive Software, Inc. (including Rockstar Games) publicly reports before January 1, 2027 that Grand Theft Auto VI has reached at least 39 million units sold-in, then the market resolves to Yes. If there is no data for the Underlying published by a Source Agency by the Expiration Date, all markets will resolve to No, unless a \"No data\" strike is listed, in which case the \"No data\" strike will resolve Yes and all others will resolve No.",
+   "close": "2027-01-01T05:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "poly:7881091",
+   "question": "Will Argentina's monthly inflation in December 2026 be between 1.4% and 1.6%?",
+   "rules": "This is a market about the monthly variation of consumer prices in Argentina, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the monthly percentage change in Argentina's Consumer Price Index (CPI / IPC) in December 2026 (Variaci\u00f3n % mensual Total nacional), according to the monthly INDEC Consumer Price Index report for the specified month.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026, currently scheduled to be released on January 14, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.\n\nThe relevant report will be made available upon release at: https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31. The relevant figure is the one listed in the report under \"Variaci\u00f3n % mensual Total nacional\".\n\nNote: This market's resolution source reports the monthly percentage change in the Argentine Consumer Price ",
+   "close": "2027-01-14T19:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXHIGHNY-26DEC25-B57.5",
+   "question": "Highest temperature in New York City on Dec 25, 2026? \u2014 57\u00b0 to 58\u00b0",
+   "rules": "If the maximum temperature recorded at New York City (CLINYC) for Dec 25, 2026, is between 57-58\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes. Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+   "close": "2026-12-26T20:00:00Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "poly:7966389",
+   "question": "Will the price of Solana be above $60 on December 28?",
+   "rules": "This market will resolve to \"Yes\" if the Binance 1 minute candle for SOL/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the SOL/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/SOL_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance SOL/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.",
+   "close": "2026-12-28T17:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:1439093",
+   "question": "US x Cuba military clash in 2026?",
+   "rules": "This market will resolve to \"Yes\" if there is a military encounter between the military forces of the United States and Cuba between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA \"military encounter\" is defined as any incident involving the use of force such as missile strikes, artillery fire, exchange of gunfire, or other forms of direct military engagement between US and Cuban military forces. Non-violent actions, such as warning shots, artillery fire into uninhabited areas, or missile launches that land in territorial waters or pass through airspace, will not qualify for a \"Yes\" resolution. Intentional ship ramming that results in significant damage to (e.g., a hole in the hull) or the sinking of a military ship by another will count toward a \"Yes\" resolution, however minor damage (scrapes, dents) will not.\n\nNote: the United States Coast Guard is considered part of the United States military, and the Cuban Border Guard is considered part of the Cuban military.\n\nThe resolution source for this market will be a consensus of credible reporting.",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "other"
+  },
+  {
+   "key": "poly:7150910",
+   "question": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+   "rules": "This market will resolve according to the highest number of units of Grand Theft Auto VI sold that Take-Two Interactive (including Rockstar Games) officially reports between market creation and December 31, 2026, 11:59 PM ET.\n\n\"Units sold\" refers to units sold-in across all platforms, editions, and formats. Figures reported as units sold-in, or as units sold without specifying a different measure, will count. Figures for sell-through, players, pre-orders, revenue, net bookings, or the Grand Theft Auto franchise as a whole will not count.\n\nIf Take-Two Interactive (including Rockstar Games) does not publish a units sold figure for Grand Theft Auto VI by December 31, 2026, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nFigures stated as a lower bound (e.g., \"over\", \"more than\", \"in excess of\" or \"surpassing\" a number) will be treated as that number. If no exact figure is available, figures stated as approximations (e.g., \"about\", \"approximately\", \"roughly\" or \"around\") will be taken at their stated value, while figures described as \"nearly\", \"almost\", \"close ",
+   "close": "2027-01-01T04:59:00Z",
+   "category": "culture"
+  }
+ ]
+}
