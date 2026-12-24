@@ -2538,5 +2538,25 @@
   "status": "same",
   "note": "Same game, Zurich win in regulation on both. 15c edge on a played game = stale price.",
   "checked": "2026-12-21"
+ },
+ "KXSNOWCHRISTMAS-25DEC26-PHL|7348619": {
+  "status": "different",
+  "note": "Kalshi counts a trace as Yes; Poly needs >=0.1 in (trace = No). Backside snow showers make trace-only outcome realistic.",
+  "checked": "2026-12-24"
+ },
+ "KXSNOWCHRISTMAS-25DEC26-NYC|7348610": {
+  "status": "different",
+  "note": "Kalshi Yes includes trace; Poly needs >=0.1 in. Trace-only outcome plausible Christmas morning.",
+  "checked": "2026-12-24"
+ },
+ "KXAMZNGUIDCAPEXA-FY27-T325B|7592070": {
+  "status": "unsure",
+  "note": "Kalshi: any 2027 capex guidance Jan-Mar; Poly: only Q4 earnings materials, range midpoint, cash capex. Usually same but source/range handling can differ.",
+  "checked": "2026-12-24"
+ },
+ "KXDFBPOKAL-27-FCA|3957657": {
+  "status": "same",
+  "note": "Both settle on Augsburg winning the 2026-27 DFB-Pokal.",
+  "checked": "2026-12-24"
  }
 }
