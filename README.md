@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-25T20:11:34Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-25T23:01:18Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-25T20:11:30Z — 240 of 240 pairs priced
-- Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-25T13:55:59Z — Kalshi 139992 markets, Polymarket 22063 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-25T23:01:17Z — Kalshi 154231 markets, Polymarket 21923 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -32,13 +32,13 @@ Running since 2026-10-14. 1064 scans so far. A pair counts as positive when buyi
 | KXDFBPOKALSCORE-26OCT27BOCM05-BOC5M051 /  | unsure | +91.7¢ | +21.1¢ | 3 | 1 | 0 | >999% |
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 61 run, 835 positive spreads seen; typical one lasted 915 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 51. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Fast-check sessions (every 15 sec): 62 run, 838 positive spreads seen; typical one lasted 930 sec, longest 120.0 min
+- Same-site bundles in the last 3 days: 52. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +3.9¢ per $1
   - polymarket: Critics Choice Awards 2027: Best Supporting Actress Winner Anne Hathaw — 5 outcomes, +3.8¢ per $1
+  - polymarket: Pro Football: 2026-27 QBR Leader Cam Ward — 2 outcomes, +3.8¢ per $1
   - kalshi: Cleveland vs Baltimore: Most Rushing Yards — 5 outcomes, +3.8¢ per $1
   - polymarket: Third-best AI Agent Lab end of December? Google — 3 outcomes, +3.8¢ per $1
-  - polymarket: Pro Football: 2026-27 Passing Touchdowns Leader Kirk Cousins — 21 outcomes, +3.7¢ per $1
 
 ## Forecast test
 
