@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-26T13:15:24Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-26T16:57:49Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,7 +8,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-26T11:57:27Z — 245 of 245 pairs priced
-- Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-26T13:15:23Z — Kalshi 158910 markets, Polymarket 23688 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1067 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 63 run, 847 positive spreads seen; typical one lasted 930 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 54. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 50. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +3.9¢ per $1
   - polymarket: Critics Choice Awards 2027: Best Supporting Actress Winner Anne Hathaw — 5 outcomes, +3.8¢ per $1
   - polymarket: Pro Football: 2026-27 QBR Leader Cam Ward — 2 outcomes, +3.8¢ per $1
@@ -42,9 +42,9 @@ Running since 2026-10-14. 1067 scans so far. A pair counts as positive when buyi
 
 ## Forecast test
 
-- Forecasts made: 187, settled: 145, still open: 42
-- Accuracy score (lower is better): Claude 0.182, market 0.116 → so far the market is more accurate; gap +0.066 (± 0.015). Needs ~100 settled before this means much.
-- Paper bets (when Claude disagreed by 5+ points): 104 bets, $31.07 staked, result $-6.15 (-20%)
+- Forecasts made: 187, settled: 147, still open: 41
+- Accuracy score (lower is better): Claude 0.182, market 0.115 → so far the market is more accurate; gap +0.067 (± 0.015). Needs ~100 settled before this means much.
+- Paper bets (when Claude disagreed by 5+ points): 105 bets, $31.17 staked, result $-6.26 (-20%)
 
 ---
 How it works: `src/` has the code, `arb/` and `forecast/` hold the data. See `CHECKIN.md` for what the twice-weekly Claude check-in does.
