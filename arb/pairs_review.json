@@ -2558,5 +2558,45 @@
   "status": "same",
   "note": "Both settle on Augsburg winning the 2026-27 DFB-Pokal.",
   "checked": "2026-12-24"
+ },
+ "KXSNOWCHRISTMAS-25DEC26-MKE|7348613": {
+  "status": "different",
+  "note": "Same family as PHL/NYC: Kalshi counts trace as Yes, Poly needs >=0.1 in. 74.7c edge is the rules gap.",
+  "checked": "2026-12-28"
+ },
+ "KXSNOWCHRISTMAS-25DEC26-CLE|7348616": {
+  "status": "different",
+  "note": "Same trace-vs-0.1in rules gap as other Christmas snow pairs.",
+  "checked": "2026-12-28"
+ },
+ "KXALEAGUEWGAME-26DEC27ADLCCM-ADL|7803429": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-28"
+ },
+ "KXALEAGUEWGAME-26DEC27ADLCCM-TIE|7803430": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-28"
+ },
+ "KXALEAGUEWGAME-26DEC27ADLCCM-CCM|7803431": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-28"
+ },
+ "KXPRESRUN-27JAN01-MGRE|3347407": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-28"
+ },
+ "KXBILLS-CHIP|1426259": {
+  "status": "same",
+  "note": "Both: chip location-verification bill becomes law by end of 2026 ET. Edge likely thin book on near-certain No.",
+  "checked": "2026-12-28"
+ },
+ "KXBILLS-AIO|1426260": {
+  "status": "same",
+  "note": "Both: AI-chip export congressional-review bill becomes law by end of 2026 ET. Same caveat: thin book.",
+  "checked": "2026-12-28"
  }
 }
