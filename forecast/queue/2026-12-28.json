@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-28",
+ "created": "2026-12-28T20:01:44Z",
+ "markets": [
+  {
+   "key": "kalshi:KXNFLGAME-27JAN03PHISF-PHI",
+   "question": "Philadelphia vs San Francisco \u2014 Philadelphia",
+   "rules": "If Philadelphia wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes. The following market refers to the team who wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-04T04:20:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXTRUMPACT-26DEC27-T2",
+   "question": "How many presidential actions will Trump take this week? (12/27-1/2) \u2014 At least 2",
+   "rules": "If Donald Trump has taken at least 2 presidential actions from Dec 27, 2026 through Jan 2, 2027 (ET) (as shown on the \u201cPresidential Actions\u201d page at whitehouse.gov by 12:00 AM ET on Jan 3, 2027), then the market resolves to Yes. How this is resolved\n\nThe market solely resolves to the publication dates visibly displayed on the \"Presidential Actions\" tab at whitehouse.gov by 12:00 AM ET on Jan 3, 2027.\nA market resolves Yes as soon as the tab shows at least its number of items dated within the week. An item counts once it is shown with a date in the week, even if it is later removed or re-dated.\nThe week runs from Dec 27, 2026 through Jan 2, 2027.\n\nPayout criteria\n\nThe actions may include proclamations, executive orders, nominations & appointments, and memoranda.\nAny item listed on the page counts, regardless of its legal effect.\n\nExamples (for Jan 10, 2026):\n\nExecutive Order with a Jan 7 signing date is released with a Jan 10 publication date \u2192 resolves Yes\nProclamation e-mailed to White House Press Pool but not uploaded until after the weekly cutoff \u2192 resolves No\nProclamation is released Jan 10 with a backdated Jan 9 publication date \u2192 resolves No\nBill signed into law and shows up ",
+   "close": "2027-01-03T05:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "poly:7911515",
+   "question": "Will annual inflation in Argentina increase by between 30% and 32.9% in December 2026?",
+   "rules": "This is a market about Argentinian inflation over the 12-month period ending December 2026, before seasonal adjustment, as reported by the National Institute of Statistics and Census (INDEC) of Argentina.\n\nThis market will resolve according to the percentage increase in Consumer Price Index (CPI / IPC) over the 12-month period ending in December 2026 (Variaci\u00f3n % interanual Total nacional) according to the monthly INDEC report.\n\nThe resolution source for this market will be the INDEC Consumer Price Index report released for December 2026 (https://www.indec.gob.ar/), currently scheduled to be released on January 14, 2027. Resolution of this market will take place upon release of the aforementioned data. If the report for December 2026 is not released by January 31, 2027, this market will resolve according to the last figure published.\n\nYou can find this report by clicking on the \u201cPrecios al consumidor\u201d option on the home page of https://www.indec.gob.ar/, and searching the PDF for the figure under \u201cVariaci\u00f3n % interanual Total nacional\u201d.\n\nNote: the resolution source for this market will be the official monthly INDEC CPI (IPC) news release, which reports inflation over 12-month perio",
+   "close": "2027-01-14T19:00:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXRT-CHI-60",
+   "question": "Children of Blood and Bone \u00b7 Rotten Tomatoes score \u2014 Above 60",
+   "rules": "If Children of Blood and Bone has a Tomatometer score of above 60 on Jan 18, 2027 at 10:00 AM ET, then the market resolves to Yes. The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+   "close": "2027-01-18T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXINXY-26DEC31H1600-B7300",
+   "question": "S&P close price end of 2026? \u2014 7,200 to 7,399.99",
+   "rules": "If the S&P 500 index value on Dec 31, 2026 at 4pm EST is between 7200-7399.99, then the market resolves to Yes. The market will close on December 31, 2026. The market will expire at the sooner of the first release of the data, or one week after December 31, 2026.\n\nPursuant to the Kalshi Rulebook, the Exchange has modified the Source Agency and Underlying for indices markets. See the rules for more information.",
+   "close": "2026-12-31T21:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXRAINPHXM-26DEC-1",
+   "question": "Rain in Phoenix in Dec 2026? \u2014 Above 1 inch",
+   "rules": "If the total precipitation at CLIPHX in Phoenix in Dec 2026 is strictly greater than 1 inches, then the market resolves to Yes. The monthly precipitation total in the first National Weather Service Daily Climate Report containing all calendar days of the month determines this market, subject to the material-error and revised-data provisions in the contract terms. Eligible markets may resolve Yes early if the latest NWS Daily Climate Report shows that month-to-date rainfall meets the market\u2019s threshold.",
+   "close": "2027-01-02T04:59:59Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "kalshi:KXBTCD-27JAN0117-T46499.99",
+   "question": "BTC price on Jan 1, 2027 at 5pm EST? \u2014 $46,500 or above",
+   "rules": "If the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 5 PM EST is above 46499.99 at 5 PM EST on Jan 1, 2027, then the market resolves to Yes. Not all cryptocurrency price data is the same. While checking a source like Google or Coinbase may help guide your decision, the price used to determine this market is based on CF Benchmarks' corresponding Real Time Index (RTI). At the last minute before expiration, 60 RTI prices are collected. The official and final value is the average of these prices.",
+   "close": "2027-01-01T22:05:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "kalshi:KXBRENTMON-26DEC3117-T89.99",
+   "question": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST? \u2014 Above $89.99",
+   "rules": "If the close price of the 1-minute candlestick for brent crude oil on December 31, 2026 at 5:00 PM EST is above 89.99 USD/Bbl, then the market resolves to Yes. The settlement value is rounded to the nearest 2 decimal places. When confirming the settlement value, note the close price for the 1-minute candlestick at a given time is the price at the end of the immediately preceding one-minute interval. For example, the candlestick timestamped 4:59 PM reflects trading during 4:59:00 PM to 4:59:59 PM and closes at 5:00:00 PM. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market.",
+   "close": "2026-12-31T22:00:00Z",
+   "category": "commodities"
+  },
+  {
+   "key": "kalshi:KXCYCLOCOUNT-27JAN01-A34000",
+   "question": "Cyclosporiasis cases reported in the US in 2026? \u2014 Above 34k",
+   "rules": "If the total number of Cyclosporiasis cases reported in the United States during 2026 is above 34000, then the market resolves to Yes. Cases are determined at 10:00 AM ET on the Expiration Date (January 8). Cases that actually occur between the end of the specified time period and Expiration do not count, but newly reported cases during this window do count if they are backdated to 2026. See the full rules for how Source Agencies are prioritized.",
+   "close": "2027-01-08T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "poly:7503885",
+   "question": "US x Iran effective ceasefire continues through January 15, 2027?",
+   "rules": "This market will resolve to \u201cNo\u201d if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to \u201cYes.\u201d\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying mil",
+   "close": "2027-01-16T04:59:00Z",
+   "category": "other"
+  }
+ ]
+}
