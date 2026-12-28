@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-28T06:47:08Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-28T10:25:49Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-28T02:41:17Z — 243 of 246 pairs priced
+- Last scan: 2026-12-28T10:25:46Z — 243 of 243 pairs priced
 - Scans in the last 24h: 5 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-28T06:47:07Z — Kalshi 128660 markets, Polymarket 23071 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1075 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1076 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 350
-- Positive pairs still in play: **603** (confirmed same bet: 33, not yet checked: 499)
-- Scans with at least one positive pair: 1074
+- Positive pairs still in play: **604** (confirmed same bet: 33, not yet checked: 500)
+- Scans with at least one positive pair: 1075
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
