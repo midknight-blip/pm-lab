@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-28T22:35:16Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-29T03:36:11Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-28T20:59:44Z — 235 of 243 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last scan: 2026-12-29T03:36:08Z — 245 of 245 pairs priced
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-28T22:35:16Z — Kalshi 134490 markets, Polymarket 22673 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1077 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1078 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 352
 - Positive pairs still in play: **602** (confirmed same bet: 35, not yet checked: 492)
-- Scans with at least one positive pair: 1076
+- Scans with at least one positive pair: 1077
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -32,8 +32,8 @@ Running since 2026-10-14. 1077 scans so far. A pair counts as positive when buyi
 | KXDFBPOKALSCORE-26OCT27BOCM05-BOC5M051 /  | unsure | +91.7¢ | +21.1¢ | 3 | 1 | 0 | >999% |
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
-- Fast-check sessions (every 15 sec): 63 run, 847 positive spreads seen; typical one lasted 930 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 53. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Fast-check sessions (every 15 sec): 64 run, 854 positive spreads seen; typical one lasted 998 sec, longest 120.0 min
+- Same-site bundles in the last 3 days: 51. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Pro Football: 2026-27 Touchdowns Leader (Team) Jacksonville Jaguars — 2 outcomes, +4.0¢ per $1
   - polymarket: Pro Football: 2026-27 QBR Leader Cam Ward — 2 outcomes, +3.8¢ per $1
   - polymarket: Japan Core CPI YoY in 2026 ≤1.9% — 2 outcomes, +3.8¢ per $1
