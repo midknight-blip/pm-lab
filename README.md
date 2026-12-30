@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-30T18:41:11Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-30T19:39:02Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2026-12-30T15:30:08Z — 242 of 245 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-30T06:39:11Z — Kalshi 139291 markets, Polymarket 22302 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2026-12-30T19:39:01Z — Kalshi 144945 markets, Polymarket 22276 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1083 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 65 run, 862 positive spreads seen; typical one lasted 1132 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 51. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 58. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Pro Football: 2026-27 Touchdowns Leader (Team) Jacksonville Jaguars — 2 outcomes, +4.0¢ per $1
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +3.9¢ per $1
+  - polymarket: Republican nomination odds leader on March 31? JD Vance — 6 outcomes, +3.8¢ per $1
   - polymarket: Japan Core CPI YoY in 2026 ≤1.9% — 2 outcomes, +3.8¢ per $1
   - kalshi: "Rockin' Around The Christmas Tree" · Billboard Hot 100 rank (Jan 2, 2 — 11 outcomes, +3.7¢ per $1
-  - polymarket: Fantasy Football: 2026-27 RB Points Leader Jahmyr Gibbs — 2 outcomes, +3.6¢ per $1
 
 ## Forecast test
 
