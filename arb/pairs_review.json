@@ -2598,5 +2598,45 @@
   "status": "same",
   "note": "Both: AI-chip export congressional-review bill becomes law by end of 2026 ET. Same caveat: thin book.",
   "checked": "2026-12-28"
+ },
+ "KXALEAGUEWGAME-26DEC30BRIPER-BRI|7871304": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-31"
+ },
+ "KXALEAGUEWGAME-26DEC30BRIPER-TIE|7871305": {
+  "status": "unsure",
+  "note": "Pair dropped from matched list before review; rules text not available.",
+  "checked": "2026-12-31"
+ },
+ "KXEPLGAME-27JAN07MUNNEW-MUN|8145930": {
+  "status": "different",
+  "note": "Kalshi 'Man Utd win' vs Polymarket 'Newcastle win' are not opposites: a draw makes both No.",
+  "checked": "2026-12-31"
+ },
+ "KXSCOTTISHPREMGAME-27JAN02DUNDUU-DUN|8111326": {
+  "status": "different",
+  "note": "Kalshi 'Dundee FC win' vs Polymarket 'Dundee United win': a draw makes both No.",
+  "checked": "2026-12-31"
+ },
+ "KXNETFLIXRANKMOVIE-27JAN04-SPID|8140476": {
+  "status": "different",
+  "note": "Kalshi counts only the Extended Cut entry; Polymarket counts Original or Extended.",
+  "checked": "2026-12-31"
+ },
+ "KXNETFLIXRANKMOVIEGLOBAL-27JAN04-SPI|8140677": {
+  "status": "different",
+  "note": "Kalshi counts only the Extended Cut entry; Polymarket counts Original or Extended.",
+  "checked": "2026-12-31"
+ },
+ "KXFEDDECISION-27JUN-C25|7707953": {
+  "status": "same",
+  "note": "Both: 25bp cut of upper bound at the June 2027 FOMC; Poly only adds rounding of odd sizes",
+  "checked": "2026-12-31"
+ },
+ "KXAMZNGUIDCAPEXA-FY27-T285B|7592068": {
+  "status": "unsure",
+  "note": "Kalshi: any 2027 capex guidance Jan-Mar; Poly: only Q4 earnings materials, range midpoint. Same as T325B review.",
+  "checked": "2026-12-31"
  }
 }
