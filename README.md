@@ -1,23 +1,23 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-31T19:56:43Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2026-12-31T22:46:36Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
 
 ## Health
 
-- Last scan: 2026-12-31T17:15:58Z — 242 of 245 pairs priced
+- Last scan: 2026-12-31T22:46:33Z — 242 of 246 pairs priced
 - Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
 - Last market list refresh: 2026-12-31T19:56:43Z — Kalshi 152328 markets, Polymarket 22790 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
-Running since 2026-10-14. 1087 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
+Running since 2026-10-14. 1088 scans so far. A pair counts as positive when buying both sides costs less than $1 after fees, at the best available price.
 
 - Positive pairs ruled out as different bets after reading the rules: 356
 - Positive pairs still in play: **612** (confirmed same bet: 36, not yet checked: 498)
-- Scans with at least one positive pair: 1086
+- Scans with at least one positive pair: 1087
 
 | Pair (Kalshi / Polymarket) | Checked | Best | Median | Times seen | Max size | Days left | Best yearly |
 |---|---|---|---|---|---|---|---|
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1087 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 67 run, 879 positive spreads seen; typical one lasted 1065 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 50. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
-  - polymarket: Pro Football: 2026-27 Touchdowns Leader (Team) Jacksonville Jaguars — 2 outcomes, +4.0¢ per $1
+- Same-site bundles in the last 3 days: 45. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +3.9¢ per $1
   - polymarket: Pro Football: 2026-27 Receptions Leader Jaxon Smith-Njigba — 3 outcomes, +3.9¢ per $1
   - polymarket: Republican nomination odds leader on March 31? JD Vance — 6 outcomes, +3.8¢ per $1
   - polymarket: How many votes will Hakeem Jeffries get on first ballot? 255-259 — 3 outcomes, +3.6¢ per $1
+  - polymarket: Grammys 2027: Best Country Duo/Group Performance Winner Horses and Div — 4 outcomes, +3.5¢ per $1
 
 ## Forecast test
 
