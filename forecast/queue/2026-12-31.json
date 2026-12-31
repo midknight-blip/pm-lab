@@ -1,0 +1,76 @@
+{
+ "batch": "2026-12-31",
+ "created": "2026-12-31T17:11:12Z",
+ "markets": [
+  {
+   "key": "kalshi:KXSUEZWEEKLY-27JAN03-T280",
+   "question": "Traffic through the Suez Canal? (12/28 - 1/3) \u2014 Above 280",
+   "rules": "If the number of transit calls through the Suez Canal as reported by the IMF PortWatch is above 280 from Dec 28, 2026 to Jan 3, 2027, then the market resolves to Yes. The total is calculated by summing daily counts from Dec 28, 2026 to Jan 3, 2027.",
+   "close": "2027-01-05T21:00:00Z",
+   "category": "politics"
+  },
+  {
+   "key": "kalshi:KXFEDCOMBO-27JAN-25H-0",
+   "question": "January 2027 Fed Combo \u00b7 Rate and Dissents \u2014 Rate: 25bp hike, Dissents: 0",
+   "rules": "If ALL of the following occur for Jan 2027: Federal Funds Rate Decision: 25bp hike, Dissents: 0, then the market resolves to Yes. This is a combination market requiring ALL specified outcomes to occur for the contract to pay out. If ANY single component resolves to No or becomes impossible, the entire contract immediately resolves to No. Each component is resolved according to its corresponding Kalshi ruleset: Federal Funds Rate Decision uses FEDDECISION, Dissents uses FOMCDISSENTCOUNT. For economic data releases, resolution uses the first officially released value (not preliminary or revised estimates unless specified). All conditions must be satisfied within the specified time period.",
+   "close": "2027-01-27T18:59:00Z",
+   "category": "economics"
+  },
+  {
+   "key": "kalshi:KXNFLSPREAD-27JAN03DETCHI-CHI4",
+   "question": "Detroit vs Chicago: Spread \u2014 Chicago wins by over 3.5 points",
+   "rules": "If Chicago wins by more than 3.5 points in the Detroit vs Chicago Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes. Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-04T00:25:00Z",
+   "category": "sports"
+  },
+  {
+   "key": "kalshi:KXRT-BEE-60",
+   "question": "The Beekeeper 2 \u00b7 Rotten Tomatoes score \u2014 Above 60",
+   "rules": "If The Beekeeper 2 has a Tomatometer score of above 60 on Jan 18, 2027 at 10:00 AM ET, then the market resolves to Yes. The \"Fresh!\" and \"Certified Fresh!\" subtitles are meant for illustrative purposes only. The Tomatometer score must be above the strike value to resolve as YES (for example, a score of 75 would resolve \"Above 75\" as No.) The market will be determined the Monday after wide release at 10:00 AM ET.\n\nThis market and these products have not been endorsed by Rotten Tomatoes. Any references to Rotten Tomatoes or any associated marks are descriptive only and do not indicate an endorsement of this product or any affiliation between Rotten Tomatoes and Kalshi.",
+   "close": "2027-01-18T15:00:00Z",
+   "category": "entertainment"
+  },
+  {
+   "key": "kalshi:KXCOSTCC-05JAN27B-T96P5",
+   "question": "Costco credit card spend growth in December 2026 \u2014 Above 96.5",
+   "rules": "If the Carbon Arc Prisms growth index for the credit card spend of Costco for the United States is above 96.5 index points at December 2026, the market resolves to Yes. This market uses the first Growth value Carbon Arc publishes for Costco Wholesale Corporation in the United States for each specified completed month in the Historical view of the Big Box Credit Card Prism, rounded to one decimal place. Carbon Arc expects the data for December 2026 to be complete by January 5, 2027. If publication is delayed, determination waits for the first completed-month value until expiration. If no reliable value is available by expiration, markets resolve to the last fair price unless a \u201cNo data\u201d strike is listed, in which case only that strike resolves to Yes.\n\nThe index measures year-over-year change in credit card spend. An index of 100 means spend equaled the same month a year earlier. A reading of 103 means spend rose 3%, and 97 means it fell 3%. Carbon Arc measures spend using its card transaction panel. Preliminary values and routine panel restatements are excluded. A pre-expiration correction applies only if Kalshi determines it fixes a material error. A hundredths digit of five or mo",
+   "close": "2027-01-05T15:00:00Z",
+   "category": "financials"
+  },
+  {
+   "key": "kalshi:KXHIGHTPHX-27JAN01-B76.5",
+   "question": "Highest temperature in Phoenix on Jan 1, 2027? \u2014 76\u00b0 to 77\u00b0",
+   "rules": "If the maximum temperature recorded at Phoenix (CLIPHX) for Jan 1, 2027, is between 76-77\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes. Not all weather data is the same. While checking a source like AccuWeather or Google Weather may help guide your decision, the official and final value used to determine this market is the maximum/minimum temperature as reported by the Weather Company.\n\nReading weather data\nPreliminary Weather Company data may be subject to rounding and conversion differences from the final reported value.\nUse caution when interpreting preliminary Weather Company readings.\n\nIf it is determined in the sole discretion of the Exchange that there is a material error in the initial non-preliminary publication, Expiration may be held until the publication of a non-materially-erroneous data revision or until the Expiration Date, whichever comes first. If no data is available at the end of this period, all markets will resolve to the last fair price determined by Kalshi. Please note, a status of \"Final\" on weather.com/kalshi is provided for convenience only, and does not guarantee data to be error-free and thus exempt from the above.",
+   "close": "2027-01-02T20:00:00Z",
+   "category": "climate and weather"
+  },
+  {
+   "key": "poly:7745901",
+   "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+   "rules": "This market will resolve to \u201cNo\u201d if the United States takes a qualifying military action against Iran between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to \u201cYes.\u201d\n\nA qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by the United States, that directly impacts Iran. An air strike includes bombs, air-to-surface missiles, and air-launched drones. A surface-to-surface missile strike includes one-way attack drones and surface-to-surface missiles such as cruise or ballistic missiles.\n\nThe following actions do not constitute a qualifying military action:\nMunitions destroyed or intercepted before impact;\nSurface-to-air missile strikes;\nSmall-arms fire;\nGround incursions;\nCyber operations;\nNaval gunfire and artillery fire;\nHowitzers, artillery pieces, mortars, and rocket artillery (e.g. MLRS systems);\nMinor surface-to-surface strikes, including short range loitering munitions, FPV drones, and ATGM strikes;\nAny threat, authorization, or announcement of force that has not been executed.\n\nAny munition that is intercepted or destroyed before impact does not constitute a qualifying mil",
+   "close": "2027-01-09T04:59:00Z",
+   "category": "other"
+  },
+  {
+   "key": "kalshi:KXDEEPSHARE-27JAN04-39.9",
+   "question": "DeepSeek market share this week (OpenRouter) \u2014 Above 39.9%",
+   "rules": "If the share of text requests on OpenRouter attributed to DeepSeek is above 39.9% during the week of Dec 28, 2026, then the market resolves to Yes. This event will resolve based on the updated share of text requests attributed to DeepSeek in OpenRouter\u2019s Market Share chart (week of Dec 28, 2026). Use the percentage displayed to one decimal place on the Text tab in Percentage view with default settings. The reading is taken at the first 10 AM ET after the week ends when OpenRouter reports usage through Sunday.\n\nIf the model author is not separately identified, including in \u201cOthers,\u201d its share is at most the lowest named share. If every share at or below that level gives the same outcome, that outcome applies. Otherwise, Kalshi settles the market at the last fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with OpenRouter. All trademarks, logos, and brand names are the property of their respective owners.",
+   "close": "2027-01-04T15:00:00Z",
+   "category": "science and technology"
+  },
+  {
+   "key": "poly:8085129",
+   "question": "Will Bitcoin dip to $46,000 December 28-January 3?",
+   "rules": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for Bitcoin (BTC/USDT) during the date range specified in the title (from 12:00 AM ET on the first date to 11:59 PM ET on the last) has a final \"Low\" price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Low\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance BTC/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+   "close": "2027-01-04T05:00:00Z",
+   "category": "crypto"
+  },
+  {
+   "key": "poly:8046468",
+   "question": "Will Elon Musk post 280-299 tweets from December 29 to January 5, 2027?",
+   "rules": "This market will resolve according to the number of times Elon Musk (@elonmusk), posts on X from December 29 12:00 PM ET to January 5, 2027 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies on the main feed such as https://x.com/elonmusk/status/1786073478711353576 will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nCommunity reposts which are not counted by the tracker not count toward the total.\n\nThe resolution source for this market is the 'Post Counter' figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, X itself may be used as a secondary resolution source.",
+   "close": "2027-01-05T17:00:00Z",
+   "category": "culture"
+  }
+ ]
+}
