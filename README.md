@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-01T03:32:16Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-01T07:03:35Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2027-01-01T03:32:14Z — 242 of 246 pairs priced
 - Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2026-12-31T19:56:43Z — Kalshi 152328 markets, Polymarket 22790 yes/no markets, 250 matched pairs
+- Last market list refresh: 2027-01-01T07:03:35Z — Kalshi 139562 markets, Polymarket 24059 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1089 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 67 run, 879 positive spreads seen; typical one lasted 1065 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 45. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 52. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+  - polymarket: Next Chief Executive of Hong Kong? John Lee — 4 outcomes, +4.0¢ per $1
+  - polymarket: UFC: Who will Carlos Ulberg fight next? Magomed Ankalaev — 4 outcomes, +4.0¢ per $1
   - polymarket: Oscars 2027: Best Animated Short Film Winner Saba — 5 outcomes, +3.9¢ per $1
   - polymarket: Pro Football: 2026-27 Receptions Leader Jaxon Smith-Njigba — 3 outcomes, +3.9¢ per $1
   - polymarket: Republican nomination odds leader on March 31? JD Vance — 6 outcomes, +3.8¢ per $1
-  - polymarket: How many votes will Hakeem Jeffries get on first ballot? 255-259 — 3 outcomes, +3.6¢ per $1
-  - polymarket: Grammys 2027: Best Country Duo/Group Performance Winner Horses and Div — 4 outcomes, +3.5¢ per $1
 
 ## Forecast test
 
