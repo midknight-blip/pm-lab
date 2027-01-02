@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-02T17:30:52Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-02T18:30:09Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -9,7 +9,7 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 
 - Last scan: 2027-01-02T14:49:35Z — 247 of 250 pairs priced
 - Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2027-01-02T06:31:32Z — Kalshi 155988 markets, Polymarket 23849 yes/no markets, 250 matched pairs
+- Last market list refresh: 2027-01-02T18:30:09Z — Kalshi 160474 markets, Polymarket 23560 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,12 +33,12 @@ Running since 2026-10-14. 1094 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 69 run, 906 positive spreads seen; typical one lasted 1155 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 43. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: UFC: Who will Carlos Ulberg fight next? Magomed Ankalaev — 4 outcomes, +4.0¢ per $1
   - polymarket: Next Chief Executive of Hong Kong? John Lee — 4 outcomes, +4.0¢ per $1
   - polymarket: Pro Football: 2026-27 Receptions Leader Jaxon Smith-Njigba — 3 outcomes, +3.9¢ per $1
   - polymarket: Republican nomination odds leader on March 31? JD Vance — 6 outcomes, +3.8¢ per $1
-  - polymarket: Japan Core CPI YoY in 2026 ≤1.9% — 2 outcomes, +3.8¢ per $1
+  - polymarket: NHL: 2027 Champion Winnipeg Jets — 17 outcomes, +3.8¢ per $1
 
 ## Forecast test
 
