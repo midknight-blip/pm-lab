@@ -1,6 +1,6 @@
 # pm-lab
 
-Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-02T00:54:28Z.
+Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Updated automatically — last update 2027-01-02T06:31:33Z.
 
 1. **Arbitrage:** do the two sites ever price the same event so that buying both sides locks in a profit after fees?
 2. **Forecasting:** can Claude's researched probabilities beat the market price?
@@ -8,8 +8,8 @@ Read-only test of two ideas on Kalshi and Polymarket. No money is involved. Upda
 ## Health
 
 - Last scan: 2027-01-02T00:54:26Z — 245 of 250 pairs priced
-- Scans in the last 24h: 4 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
-- Last market list refresh: 2027-01-01T19:57:26Z — Kalshi 148864 markets, Polymarket 24051 yes/no markets, 250 matched pairs
+- Scans in the last 24h: 3 (GitHub runs these roughly every 15 min; 60-96 is normal), errors: 0
+- Last market list refresh: 2027-01-02T06:31:32Z — Kalshi 155988 markets, Polymarket 23849 yes/no markets, 250 matched pairs
 
 ## Arbitrage test
 
@@ -33,7 +33,7 @@ Running since 2026-10-14. 1092 scans so far. A pair counts as positive when buyi
 | KXEFLCHAMPIONSHIPGAME-26DEC05BRCSWA-BRC /  | unsure | +87.4¢ | +87.4¢ | 1 | 50 | 0 | >999% |
 
 - Fast-check sessions (every 15 sec): 68 run, 886 positive spreads seen; typical one lasted 1155 sec, longest 120.0 min
-- Same-site bundles in the last 3 days: 43. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
+- Same-site bundles in the last 3 days: 47. These only work if the listed outcomes cover every possibility, which still needs checking. Top ones:
   - polymarket: Next Chief Executive of Hong Kong? John Lee — 4 outcomes, +4.0¢ per $1
   - polymarket: UFC: Who will Carlos Ulberg fight next? Magomed Ankalaev — 4 outcomes, +4.0¢ per $1
   - polymarket: Pro Football: 2026-27 Receptions Leader Jaxon Smith-Njigba — 3 outcomes, +3.9¢ per $1
